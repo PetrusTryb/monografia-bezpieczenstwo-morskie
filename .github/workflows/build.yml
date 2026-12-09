@@ -3,10 +3,10 @@ name: Build Monograph PDF
 on:
   push:
     branches: [main]
+    tags:
+      - "v*"
   pull_request:
     branches: [main]
-  tags:
-    - "v*"
   workflow_dispatch:
 
 permissions:
