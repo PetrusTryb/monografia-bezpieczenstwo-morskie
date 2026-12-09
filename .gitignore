@@ -1,0 +1,8 @@
+# Wygenerowane PDF-y (budowane automatycznie w CI lub poleceniem `typst compile`)
+*.pdf
+!docs/*.pdf
+
+# Pliki tymczasowe edytorów i systemu
+.DS_Store
+*.swp
+*~

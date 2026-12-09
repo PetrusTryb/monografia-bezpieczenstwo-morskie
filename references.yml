@@ -1,0 +1,773 @@
+# Ujednolicona bibliografia monografii (format Hayagriva YAML)
+# Zawiera źródła z rozdziału 1 (dotychczasowe odnośniki URL) oraz pełną bibliografię rozdziału 2 ([1]–[92]).
+
+# --- Źródła z rozdziału 1 ---
+
+ch1-britannica-atlantic:
+  type: reference
+  title: "Atlantic Ocean"
+  author: "Encyclopaedia Britannica"
+  url: https://www.britannica.com/place/Atlantic-Ocean/
+
+ch1-cidob-atlantic:
+  type: report
+  title: "Maritime security in the Atlantic"
+  author: "CIDOB (Barcelona Centre for International Affairs)"
+  url: https://www.cidob.org/en/publications/maritime-security-atlantic
+
+ch1-nato-marcom:
+  type: reference
+  title: "Allied Maritime Command (MARCOM)"
+  author: "NATO MARCOM"
+  url: https://mc.nato.int/
+
+ch1-emsa-wedo:
+  type: reference
+  title: "What we do"
+  author: "EMSA"
+  url: https://www.emsa.europa.eu/we-do.html
+
+ch1-emsa-mission:
+  type: reference
+  title: "Mission statements"
+  author: "EMSA"
+  url: https://www.emsa.europa.eu/about/mission-statements.html
+
+ch1-ospar-how:
+  type: reference
+  title: "How OSPAR works"
+  author: "OSPAR Commission"
+  url: https://www.ospar.org/about/how
+
+ch1-ospar-objectives:
+  type: report
+  title: "OSPAR Secretariat Objectives"
+  author: "OSPAR Commission"
+  url: https://www.ospar.org/site/assets/files/1202/secretariat_objectives.pdf
+
+ch1-imo-about:
+  type: reference
+  title: "About IMO"
+  author: "IMO"
+  url: https://www.imo.org/en/about/pages/default.aspx
+
+ch1-esa-satais:
+  type: artwork
+  title: "SAT-AIS artist’s impression"
+  author: "ESA"
+  date: 2014
+  url: https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2014/07/sat-ais_artists_impression/14613281-1-eng-GB/SAT-AIS_artists_impression_pillars.jpg
+
+ch1-esa-surveillance:
+  type: artwork
+  title: "Satellites for maritime surveillance"
+  author: "ESA"
+  date: 2011
+  url: https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2011/07/satellites_for_maritime_surveillance/9918984-2-eng-GB/Satellites_for_maritime_surveillance_pillars.jpg
+
+# --- Źródła z rozdziału 2 (dawne [1]–[92]) ---
+
+ref-01:
+  type: report
+  title: "Review of Maritime Transport (strona serii wydawniczej)"
+  author: "UNCTAD"
+  date: 2026
+  url: https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport
+
+ref-02:
+  type: report
+  title: "DG MOVE, Maritime"
+  author: "Komisja Europejska"
+  date: 2026
+  url: https://transport.ec.europa.eu/transport-modes/maritime_en
+
+ref-03:
+  type: report
+  title: "Successful Refloating of EVER GIVEN"
+  author: "Suez Canal Authority"
+  date: 2021
+  url: https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/nav_29-03-2021.aspx
+
+ref-04:
+  type: report
+  title: "Review of Maritime Transport 2024: Navigating maritime chokepoints"
+  author: "UNCTAD"
+  serial-number: "UNCTAD/RMT/2024"
+  date: 2024
+  url: https://unctad.org/system/files/official-document/rmt2024_en.pdf
+
+ref-05:
+  type: report
+  title: "1:50m Physical Vectors: Land (domena publiczna)"
+  author: "Natural Earth"
+  date: 2026
+  url: https://www.naturalearthdata.com
+
+ref-06:
+  type: report
+  title: "Rezolucja MSC.85(70): Mandatory ship reporting systems"
+  author: "IMO"
+  date: 1998
+  url: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.85(70).pdf
+
+ref-07:
+  type: report
+  title: "Rezolucja MSC.332(90): Mandatory ship reporting system in the Storebælt (Great Belt) traffic area (BELTREP)"
+  author: "IMO"
+  date: 2012
+  url: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.332(90).pdf
+
+ref-08:
+  type: report
+  title: "Master’s Guide: GOFREP Area"
+  author: "Fintraffic"
+  date: 2026
+  url: https://mastersguide.fintraffic.fi/en/gofrep-area
+
+ref-09:
+  type: report
+  title: "Rezolucja MSC.300(87): Mandatory ship reporting system in the Strait of Gibraltar (GIBREP)"
+  author: "IMO"
+  date: 2010
+  url: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.300(87).pdf
+
+ref-10:
+  type: report
+  title: "Vessel Traffic and Pilotage Services"
+  author: "Kıyı Emniyeti Genel Müdürlüğü"
+  date: 2026
+  url: https://kiyiemniyeti.gov.tr/vessel_traffic_and_pilotage_services
+
+ref-11:
+  type: report
+  title: "COLREG – Preventing collisions at sea"
+  author: "IMO"
+  date: 2026
+  url: https://www.imo.org/en/ourwork/safety/pages/preventing-collisions.aspx
+
+ref-12:
+  type: report
+  title: "Dover Strait crossings: Channel VTS"
+  author: "Maritime and Coastguard Agency"
+  date: 2024
+  url: https://www.gov.uk/government/publications/dover-strait-crossings-channel-navigation-information-service
+
+ref-13:
+  type: report
+  title: "Throughput in the port of Rotterdam shows a slight decline"
+  author: "Port of Rotterdam Authority"
+  date: 2026
+  url: https://www.portofrotterdam.com/en/news-and-press-releases/throughput-port-rotterdam-shows-slight-decline
+
+ref-14:
+  type: report
+  title: "Port of Antwerp-Bruges ends 2025 with resilience in a turbulent trading climate"
+  author: "Port of Antwerp-Bruges"
+  date: 2026
+  url: https://newsroom.portofantwerpbruges.com/en/press-releases/port-of-antwerp-bruges-ends-2025-with-resilience-in-a-turbulent-trading-climate
+
+ref-15:
+  type: report
+  title: "Seegüterumschlag"
+  author: "Hafen Hamburg Marketing"
+  date: 2026
+  url: https://www.hafen-hamburg.de/de/aktuelles/statistiken/seegueterumschlag
+
+ref-16:
+  type: artwork
+  title: "Maasvlakte-europort (Wikimedia Commons, licencja CC BY-SA 3.0)"
+  author: "Nitot"
+  date: 2007
+  url: https://commons.wikimedia.org/wiki/File:Maasvlakte-europort.jpg
+
+ref-17:
+  type: artwork
+  title: "Maasvlakte, containeropslag (Wikimedia Commons, licencja CC BY-SA 3.0)"
+  author: "Michielverbeek"
+  date: 2014
+  url: https://commons.wikimedia.org/wiki/File:Maasvlakte,_containeropslag_foto1_2014-03-09_11.12.jpg
+
+ref-18:
+  type: report
+  title: "Cyber Risk Management for Ports. Guidelines for cybersecurity in the maritime sector"
+  author: "ENISA"
+  date: 2020
+  serial-number:
+    doi: 10.2824/671060
+
+ref-19:
+  type: report
+  title: "Mandatory container pick-up based on identity"
+  author: "NxtPort"
+  date: 2023
+  url: https://www.certifiedpickup.eu/en/mandatory-container-pick-based-identity
+
+ref-20:
+  type: report
+  title: "Certified Pick up: What & why"
+  author: "NxtPort"
+  date: 2026
+  url: https://www.certifiedpickup.com/en/what-why
+
+ref-21:
+  type: report
+  title: "Secure Chain"
+  author: "Portbase"
+  date: 2026
+  url: https://www.portbase.com/en/programs/secure-chain/
+
+ref-22:
+  type: report
+  title: "Strona projektu Baltic Pipe"
+  author: "Baltic Pipe Project"
+  date: 2022
+  url: https://www.baltic-pipe.eu/
+
+ref-23:
+  type: report
+  title: "GAZ-SYSTEM zakończył rozbudowę Terminala LNG w Świnoujściu"
+  author: "GAZ-SYSTEM"
+  date: 2025
+  url: https://www.gaz-system.pl/pl/dla-mediow/komunikaty-prasowe/2025/styczen/22-01-2025-gaz-system-zakonczyl-rozbudowe-terminala-lng-w-swinoujsciu.html
+
+ref-24:
+  type: report
+  title: "AIS transponders"
+  author: "IMO"
+  date: 2026
+  url: https://www.imo.org/en/OurWork/Safety/Pages/AIS.aspx
+
+ref-25:
+  type: report
+  title: "Zalecenie ITU-R M.1371-5: Technical characteristics for an automatic identification system using time division multiple access in the VHF maritime mobile frequency band"
+  author: "ITU"
+  date: 2014
+  url: https://www.itu.int/rec/R-REC-M.1371/en
+
+ref-26:
+  type: report
+  title: "Guideline 1082: An Overview of AIS, wyd. 2.0"
+  author: "IALA"
+  date: 2016
+  url: https://navcen.uscg.gov/sites/default/files/pdf/IALA_Guideline_1082_An_Overview_of_AIS.pdf
+
+ref-27:
+  type: article
+  title: "GPS Jamming and the Impact on Maritime Navigation"
+  author: ["Grant, A.", "Williams, P.", "Ward, N.", "Basker, S."]
+  date: 2009
+  parent:
+    type: periodical
+    title: "Journal of Navigation"
+    volume: 62
+    issue: 2
+  serial-number:
+    doi: 10.1017/S0373463308005213
+
+ref-28:
+  type: report
+  title: "Performance of AIS sensors in space – PASTA-MARE project final report executive summary"
+  author: "Komisja Europejska"
+  date: 2011
+  url: https://maritime-forum.ec.europa.eu/contents/performance-ais-sensors-space-pasta-mare-project-final-report-executive-summary_en
+
+ref-29:
+  type: article
+  title: "Ukraine War Turns Black Sea Into World’s Deadliest Shipping Lane – WSJ"
+  author: "The Moscow Times"
+  date: 2026
+  url: https://www.themoscowtimes.com/2026/11/12/ukraine-war-turns-black-sea-into-worlds-deadliest-shipping-lane-wsj-a94243
+
+ref-30:
+  type: article
+  title: "Global food security is under threat"
+  author: "Ghandir, H."
+  date: 2026
+  parent:
+    type: newspaper
+    title: "Al Jazeera"
+  url: https://www.aljazeera.com/news-analysis/2026/11/3/global-food-security-is-under-threat
+
+ref-31:
+  type: report
+  title: "Ukraine and 34 countries seek IMO action over escalating Black Sea shipping attacks"
+  author: "SAFETY4SEA"
+  date: 2026
+  url: https://safety4sea.com/ukraine-and-34-countries-seek-imo-action-over-escalating-black-sea-shipping-attacks/
+
+ref-32:
+  type: report
+  title: "SentiWiki: S1 Mission"
+  author: "ESA"
+  date: 2026
+  url: https://sentiwiki.copernicus.eu/web/s1-mission
+
+ref-33:
+  type: article
+  title: "The SUMO Ship Detector Algorithm for Satellite Radar Images"
+  author: "H. Greidanus i in."
+  date: 2017
+  parent:
+    type: periodical
+    title: "Remote Sensing"
+    volume: 9
+    issue: 3
+    page-total: 246
+  serial-number:
+    doi: 10.3390/rs9030246
+
+ref-34:
+  type: artwork
+  title: "Oil spill spread (zawiera zmodyfikowane dane Copernicus Sentinel, przetworzone przez ESA, licencja CC BY-SA 3.0 IGO)"
+  author: "ESA"
+  date: 2018
+  url: https://www.esa.int/ESA_Multimedia/Images/2018/10/Oil_spill_spread
+
+ref-35:
+  type: report
+  title: "How the Baltic Sea nations have tackled suspicious cable cuts"
+  author: "Braw, E."
+  publisher: "Atlantic Council"
+  date: 2025
+  url: https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-baltic-sea-nations-have-tackled-suspicious-cable-cuts/
+
+ref-36:
+  type: report
+  title: "Battle of the Baltic: Safeguarding critical undersea infrastructure"
+  author: "Majcin, J."
+  publisher: "European Policy Centre"
+  date: 2025
+  url: https://www.epc.eu/publication/Battle-of-the-Baltic-Safeguarding-critical-undersea-infrastructure-645780/
+
+ref-37:
+  type: report
+  title: "Joint Expeditionary Force activates UK-led reaction system to track threats to undersea infrastructure and monitor Russian shadow fleet"
+  author: "Ministry of Defence (Wielka Brytania)"
+  date: 2025
+  url: https://www.gov.uk/government/news/joint-expeditionary-force-activates-uk-led-reaction-system-to-track-threats-to-undersea-infrastructure-and-monitor-russian-shadow-fleet
+
+ref-38:
+  type: article
+  title: "Vessel Detection and Localization Using Distributed Acoustic Sensing in Submarine Optical Fiber Cables"
+  author: "E. E. Ramirez-Torres i in."
+  date: 2026
+  note: "arXiv:2509.11614"
+  serial-number:
+    doi: 10.1109/JSTARS.2026.3716768
+
+ref-39:
+  type: report
+  title: "The Border Guard tests safeguarding of subsea cables together with its partners"
+  author: "Rajavartiolaitos"
+  date: 2026
+  url: https://raja.fi/en/-/the-border-guard-tests-safeguarding-of-subsea-cables-together-with-its-partners
+
+ref-40:
+  type: report
+  title: "Maritime piracy incidents remain at historic lows despite Somali piracy concerns"
+  author: "ICC International Maritime Bureau"
+  date: 2026
+  url: https://iccwbo.org/news-publications/news/maritime-piracy-incidents-remain-at-historic-lows-despite-somali-piracy-concerns/
+
+ref-41:
+  type: report
+  title: "Rezolucja MSC.202(81): Adoption of amendments to the International Convention for the Safety of Life at Sea, 1974 (prawidło V/19-1)"
+  author: "IMO"
+  date: 2006
+  url: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.202(81).pdf
+
+ref-42:
+  type: report
+  title: "Long-range identification and tracking (LRIT)"
+  author: "IMO"
+  date: 2026
+  url: https://www.imo.org/en/OurWork/Safety/Pages/LRIT.aspx
+
+ref-43:
+  type: report
+  title: "EU LRIT Cooperative Data Centre"
+  author: "EMSA"
+  date: 2026
+  url: https://www.emsa.europa.eu/lrit/lrit-home.html
+
+ref-44:
+  type: report
+  title: "Rezolucja MSC.136(76): Performance standards for a ship security alert system"
+  author: "IMO"
+  date: 2002
+  url: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.136(76).pdf
+
+ref-45:
+  type: report
+  title: "Irregular border crossings down 26% in 2025, Europe must stay prepared"
+  author: "Frontex"
+  date: 2026
+  url: https://www.frontex.europa.eu/media-centre/news/news-release/frontex-irregular-border-crossings-down-26-in-2025-europe-must-stay-prepared-lyKpVb
+
+ref-46:
+  type: report
+  title: "Monitoring and risk analysis"
+  author: "Frontex"
+  date: 2026
+  url: https://www.frontex.europa.eu/what-we-do/monitoring-and-risk-analysis/monitoring-and-risk-analysis/
+
+ref-47:
+  type: report
+  title: "Sistema Integrado de Vigilancia Exterior (SIVE)"
+  author: "Guardia Civil"
+  date: 2025
+  url: https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2025/Armas_y_Explosivos/SIVE.pdf
+
+ref-48:
+  type: report
+  title: "The CleanSeaNet Service: Taking measures to detect and deter marine pollution"
+  author: "EMSA"
+  date: 2014
+  url: https://www.emsa.europa.eu/csn-menu/download/2913/2123/23.html
+
+ref-49:
+  type: article
+  title: "A Review of Oil Spill Remote Sensing"
+  author: ["Fingas, M.", "Brown, C. E."]
+  date: 2018
+  parent:
+    type: periodical
+    title: "Sensors"
+    volume: 18
+    issue: 1
+  page-range: 91
+  serial-number:
+    doi: 10.3390/s18010091
+
+ref-50:
+  type: article
+  title: "Marine Oil Spill Detection from SAR Images Based on Attention U-Net Model Using Polarimetric and Wind Speed Information"
+  author: ["Chen, Y.", "Wang, Z."]
+  date: 2022
+  parent:
+    type: periodical
+    title: "International Journal of Environmental Research and Public Health"
+    volume: 19
+    issue: 19
+  page-range: 12315
+  serial-number:
+    doi: 10.3390/ijerph191912315
+
+ref-51:
+  type: report
+  title: "CleanSeaNet Service"
+  author: "EMSA"
+  date: 2026
+  url: https://www.emsa.europa.eu/csn-menu/csn-service.html
+
+ref-52:
+  type: report
+  title: "IS-GPS-200N: NAVSTAR GPS Space Segment/Navigation User Segment Interfaces"
+  author: "Space Systems Command"
+  date: 2022
+  url: https://www.gps.gov/sites/default/files/2025-07/IS-GPS-200N.pdf
+
+ref-53:
+  type: report
+  title: "Galileo Open Service Signal-In-Space Interface Control Document, wyd. 2.1"
+  author: "Unia Europejska"
+  date: 2023
+  url: https://www.gsc-europa.eu/sites/default/files/sites/all/files/Galileo_OS_SIS_ICD_v2.1.pdf
+
+ref-54:
+  type: report
+  title: "What is Galileo?"
+  author: "ESA"
+  date: 2026
+  url: https://www.esa.int/Applications/Satellite_navigation/Galileo/What_is_Galileo
+
+ref-55:
+  type: report
+  title: "NATO Shipping Centre Reports on GNSS Disturbances"
+  author: "NATO Shipping Centre"
+  date: 2026
+  url: https://shipping.nato.int/nsc/media-centre/news-archive/2026/nato-shipping-centre-reports-on-gnss-disturbances.aspx
+
+ref-56:
+  type: article
+  title: "GNSS Jamming Detection with Automatic Gain Control (AGC) and Carrier-to-Noise Ratio Density (CNO) Observables from a COTS receiver"
+  author: ["Kazim, S. A.", "Darwich, A.", "Marais, J."]
+  date: 2026
+  note: "arXiv:2602.12688"
+  url: https://arxiv.org/abs/2602.12688
+
+ref-57:
+  type: article
+  title: "Testing GNSS Receivers against Jamming and Spoofing Attacks"
+  author: "M. Irsigler i in."
+  date: 2025
+  parent:
+    type: periodical
+    title: "GPS World"
+  url: https://www.gpsworld.com/testing-gnss-receivers-against-jamming-and-spoofing-attacks/
+
+ref-58:
+  type: artwork
+  title: "Cap San Diego Brücke Radar ECDIS (Wikimedia Commons, licencja CC BY-SA 4.0)"
+  author: "Krahe, M."
+  date: 2015
+  url: https://commons.wikimedia.org/wiki/File:Cap_San_Diego_Br%C3%BCcke_Radar_ECDIS.jpg
+
+ref-59:
+  type: report
+  title: "Report on GNSS Interference in the Baltic Sea: Analysis Using a Terrestrial Monitoring System and Comparison with ADS-B Data"
+  author: ["GPSPATRON", "Uniwersytet Morski w Gdyni"]
+  date: 2025
+  url: https://www.cyntony.com/hubfs/Baltic%20Sea%20GNSS%20Interference%20White%20Paper.pdf
+
+ref-60:
+  type: report
+  title: "New GNSS Interference Report Released: Shipborne Measurements Near the Kaliningrad Border"
+  author: "GPSPATRON"
+  date: 2025
+  url: https://gpspatron.com/resource-center/new-gnss-interference-report-released-shipborne-measurements-near-the-kaliningrad-border/
+
+ref-61:
+  type: article
+  title: "GNSS interference incidents in the Middle East Gulf are on the rise again"
+  author: "Göksedef, E."
+  date: 2026
+  parent:
+    type: periodical
+    title: "Lloyd’s List"
+  url: https://www.lloydslist.com/LL1156558/GNSS-interference-incidents-in-the-Middle-East-Gulf-are-on-the-rise-again
+
+ref-62:
+  type: article
+  title: "GNSS Interference Complicates Navigation as Hormuz Shipping Disruption Deepens"
+  author: "Inside GNSS"
+  date: 2026
+  url: https://insidegnss.com/gnss-interference-complicates-navigation-as-hormuz-shipping-disruption-deepens/
+
+ref-63:
+  type: article
+  title: "Pinpointing GNSS Interference from Low Earth Orbit"
+  author: ["Clements, Z.", "Humphreys, T. E.", "Ellis, P. B."]
+  date: 2023
+  parent:
+    type: periodical
+    title: "Inside GNSS"
+    volume: 18
+    issue: 5
+  url: https://insidegnss.com/pinpointing-gnss-interference-from-low-earth-orbit/
+
+ref-64:
+  type: report
+  title: "OFAC Alert: Iranian Shadow Fleet Reliance on False Flags for Sanctions Evasion"
+  author: "OFAC"
+  date: 2026
+  url: https://ofac.treasury.gov/media/937316/download?inline
+
+ref-65:
+  type: report
+  title: "Seven Shadow Fleet Tankers Spoof AIS to Hide Novorossiysk Voyages"
+  author: "Wiese Bockmann, M."
+  publisher: "Windward"
+  date: 2026
+  url: https://windward.ai/blog/seven-shadow-fleet-tankers-spoof-ais-to-hide-novorossiysk-voyages/
+
+ref-66:
+  type: report
+  title: "Russia’s war of aggression against Ukraine: 20th round of stern EU sanctions (komunikat prasowy)"
+  author: "Rada UE"
+  date: 2026
+  url: https://www.consilium.europa.eu/en/press/press-releases/2026/04/23/russia-s-war-of-aggression-against-ukraine-20th-round-of-stern-eu-sanctions-hits-energy-military-industrial-complex-trade-and-financial-services-including-crypto/
+
+ref-67:
+  type: report
+  title: "VDES – VHF Data Exchange System"
+  author: "IALA"
+  date: 2026
+  url: https://www.iala.int/technical/connectivity/vdes-vhf-data-exchange-system/
+
+ref-68:
+  type: report
+  title: "NotPetya: A Columbia University Case Study"
+  author: ["Steinberg, S.", "Stepan, A.", "Neary, K."]
+  serial-number: "SIPA-21-022.1"
+  date: 2021
+  url: https://www.sipa.columbia.edu/sites/default/files/2022-11/NotPetya%20Final.pdf
+
+ref-69:
+  type: article
+  title: "Cyberattack cost Maersk as much as USD 300 million and disrupted operations for 2 weeks"
+  author: "Leovy, J."
+  date: 2017
+  parent:
+    type: newspaper
+    title: "Los Angeles Times"
+  url: https://www.latimes.com/business/la-fi-maersk-cyberattack-20170817-story.html
+
+ref-70:
+  type: report
+  title: "Rezolucja MSC.428(98): Maritime Cyber Risk Management in Safety Management Systems"
+  author: "IMO"
+  date: 2017
+  url: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.428(98).pdf
+
+ref-71:
+  type: report
+  title: "IACS UR E26 and E27 Press Release"
+  author: "IACS"
+  date: 2023
+  url: https://iacs.org.uk/news/iacs-ur-e26-and-e27-press-release
+
+ref-72:
+  type: legislation
+  title: "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2022/2555 z dnia 14 grudnia 2022 r. (dyrektywa NIS 2)"
+  date: 2022
+  serial-number: "Dz.U. UE L 333"
+  url: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32022L2555
+
+ref-73:
+  type: report
+  title: "Galileo’s OSNMA Authentication Service Now Operational"
+  author: "Komisja Europejska – DG DEFIS"
+  date: 2025
+  url: https://defence-industry-space.ec.europa.eu/galileos-osnma-authentication-service-now-operational-2025-08-25_en
+
+ref-74:
+  type: report
+  title: "Galileo OSNMA Signal-In-Space Interface Control Document, wyd. 1.1"
+  author: "Unia Europejska"
+  date: 2023
+  url: https://www.gsc-europa.eu/sites/default/files/sites/all/files/Galileo_OSNMA_SIS_ICD_v1.1.pdf
+
+ref-75:
+  type: report
+  title: "Galileo’s first civil authenticated position fix under spoofing conditions"
+  author: "ESA"
+  date: 2026
+  url: https://www.esa.int/Applications/Satellite_navigation/Galileo/Galileo_s_first_civil_authenticated_position_fix_under_spoofing_conditions
+
+ref-76:
+  type: report
+  title: "Rezolucja MSC.401(95): Performance standards for multi-system shipborne radionavigation receivers"
+  author: "IMO"
+  date: 2015
+  url: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.401(95).pdf
+
+ref-77:
+  type: report
+  title: "Towards standardisation – satellite-independent navigation in the Baltic Sea"
+  author: "DLR"
+  date: 2025
+  url: https://www.dlr.de/en/latest/news/2025/towards-standardisationsatellite-independent-navigation-in-the-baltic-sea
+
+ref-78:
+  type: article
+  title: "Signal Research for Alternative Baltic Navigation System"
+  author: ["Dziewicki, M.", "Młotkowski, J.", "Stupak, T."]
+  date: 2020
+  parent:
+    type: periodical
+    title: "TransNav"
+    volume: 14
+    issue: 4
+  page-range: 799-802
+  serial-number:
+    doi: 10.12716/1001.14.04.02
+
+ref-79:
+  type: report
+  title: "R-Mode Baltic"
+  author: "Interreg Baltic Sea Region"
+  date: 2026
+  url: https://interreg-baltic.eu/project/r-mode-baltic/
+
+ref-80:
+  type: article
+  title: "Gdy GPS kłamie na Bałtyku"
+  author: "Graczyk, K."
+  publisher: "Instytut Łączności – PIB"
+  date: 2026
+  url: https://www.il-pib.pl/aktualnosci/gdy-gps-kamie-na-batyku-jak-naukowcy-z-instytutu-acznosci-rozwijaja-zapasowy-system-wyznaczania-pozycji-statkow/
+
+ref-81:
+  type: report
+  title: "Automated Behaviour Monitoring (Integrated Maritime Services)"
+  author: "EMSA"
+  date: 2026
+  url: https://www.emsa.europa.eu/combined-maritime-data-menu/abm.html
+
+ref-82:
+  type: legislation
+  title: "Dyrektywa 2002/59/WE Parlamentu Europejskiego i Rady z dnia 27 czerwca 2002 r. ustanawiająca wspólnotowy system monitorowania i informacji o ruchu statków"
+  date: 2002
+  serial-number: "Dz.U. WE L 208"
+  url: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32002L0059
+
+ref-83:
+  type: report
+  title: "Copernicus Maritime Surveillance"
+  author: "EMSA"
+  date: 2026
+  url: https://www.emsa.europa.eu/copernicus.html
+
+ref-84:
+  type: report
+  title: "Copernicus Maritime Surveillance Product Catalogue"
+  author: "EMSA"
+  date: 2020
+  url: https://www.emsa.europa.eu/publications/item/3025-copernicus-maritime-surveillance-product-catalogue.html
+
+ref-85:
+  type: report
+  title: "EMSA sniffer drone monitoring sulphur and nitrogen emissions from ships operating in the Channel"
+  author: "EMSA"
+  date: 2022
+  url: https://www.emsa.europa.eu/newsroom/latest-news/item/4740-emsa-sniffer-drone-monitoring-sulphur-and-nitrogen-emissions-from-ships-operating-in-the-channel.html
+
+ref-86:
+  type: article
+  title: "Over 10k Flight Hours: ADAS Delivers Turnkey Heron 1 UAS Services for Frontex/Malta"
+  author: "Airbus"
+  date: 2026
+  url: https://www.airbus.com/en/newsroom/stories/2026-03-over-10k-flight-hours-adas-delivers-turnkey-heron-1-uas-services-for-frontexmalta
+
+ref-87:
+  type: report
+  title: "CISE – How does CISE work technically?"
+  author: "EMSA"
+  date: 2026
+  url: https://www.emsa.europa.eu/faq/item/3924-how-does-cise-work-technically.html
+
+ref-88:
+  type: report
+  title: "CISE – What is the Operational Phase of CISE?"
+  author: "EMSA"
+  date: 2026
+  url: https://www.emsa.europa.eu/cise/faq-cise/item/5296-what-is-the-operational-phase-of-cise.html
+
+ref-89:
+  type: report
+  title: "Galileo now replying to SOS messages worldwide"
+  author: "ESA"
+  date: 2020
+  url: https://www.esa.int/Applications/Satellite_navigation/Galileo_now_replying_to_SOS_messages_worldwide
+
+ref-90:
+  type: report
+  title: "The Galileo/SAR unique feature „Return Link” enters Full Operational Capacity just one year after its presentation"
+  author: "Komisja Europejska – DG DEFIS"
+  date: 2021
+  url: https://defence-industry-space.ec.europa.eu/galileosar-unique-feature-return-link-enters-full-operational-capacity-just-one-year-after-its-2021_en
+
+ref-91:
+  type: report
+  title: "EU GOVSATCOM: Securing Europe, from ground to space"
+  author: "Komisja Europejska – DG DEFIS"
+  date: 2026
+  url: https://defence-industry-space.ec.europa.eu/eu-govsatcom-securing-europe-ground-space-2026-02-26_en
+
+ref-92:
+  type: article
+  title: "OBSERVER: How the European Union is accelerating and reinforcing IRIS²"
+  author: "EU Space"
+  date: 2026
+  url: https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2
