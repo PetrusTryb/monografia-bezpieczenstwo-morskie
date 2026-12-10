@@ -7,7 +7,8 @@ Zunifikowana akademicka wersja monografii studenckiej przygotowanej w ramach zaj
 ```text
 .
 ├── main.typ                       # Dokument główny, strona tytułowa, spis treści, bibliografia
-├── template.typ                   # Minimalistyczny szablon akademicki (STIX Two, tabele, podsumowania)
+├── presentation.typ               # Prezentacja: składa slajdy rozdziałów z katalogu presentations/
+├── template.typ                   # Szablon monografii oraz slajdów (wzorzec PG, format 4:3)
 ├── references.yml                 # Ujednolicona bibliografia (Hayagriva YAML, styl IEEE)
 ├── chapters/
 │   ├── 01-atlantyk.typ            # Rozdział 1 – Ocean Atlantycki
@@ -15,6 +16,7 @@ Zunifikowana akademicka wersja monografii studenckiej przygotowanej w ramach zaj
 │   ├── 03-ciesnina-tajwanska.typ  # Rozdział 3 – Cieśnina Tajwańska i morza chińskie
 │   ├── 04-morze-baltyckie.typ     # Rozdział 4 – Morze Bałtyckie
 │   └── 05-akronimy.typ            # Wspólny wykaz skrótów i akronimów
+├── presentations/                 # Slajdy rozdziałów 1–4 (po trzy na podrozdział)
 ├── assets/images/                 # Ryciny, mapy i schematy wykorzystane w rozdziałach
 └── .github/workflows/build.yml    # Automatyczne budowanie PDF w GitHub Actions
 ```
@@ -32,6 +34,12 @@ Wymagany jest [Typst](https://typst.app/) (`>= 0.13`) oraz zainstalowane czcionk
   typst compile main.typ monografia.pdf --input draft=false
   ```
 
+- **Prezentacja** (wymaga czcionki `Liberation Sans`):
+  ```bash
+  typst compile presentation.typ prezentacja.pdf
+  ```
+  Slajdy kolejnego rozdziału dodaje się jako plik `presentations/NN-nazwa.typ` (zaczynający się od `#chapter-slide(...)`) i dopisuje `#include` w `presentation.typ`.
+
 ## Automatyzacja (GitHub Actions)
 
-Każdy `push` oraz `pull_request` do gałęzi `main` automatycznie kompiluje obie wersje PDF (`monografia.pdf` i `monografia-draft.pdf`) i udostępnia je jako artefakty w zakładce **Actions**. Wypchnięcie taga postaci `v*` publikuje gotowe pliki PDF jako GitHub Release.
+Każdy `push` oraz `pull_request` do gałęzi `main` automatycznie kompiluje obie wersje monografii (`monografia.pdf` i `monografia-draft.pdf`) oraz prezentację (`prezentacja.pdf`) i udostępnia je jako artefakty w zakładce **Actions**. Wypchnięcie taga postaci `v*` publikuje gotowe pliki PDF jako GitHub Release.
