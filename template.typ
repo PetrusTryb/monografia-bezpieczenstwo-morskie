@@ -355,3 +355,107 @@
 
   body
 }
+
+// ---------------------------------------------------------------------------
+// Slajdy prezentacji (4:3) w kolorystyce Politechniki Gdańskiej
+// ---------------------------------------------------------------------------
+
+#let pg-navy = rgb("#003767")
+#let pg-red = rgb("#E31B23")
+#let pg-grey = rgb("#5B6168")
+#let pg-tint = rgb("#EEF3F8")
+
+#let deck(title: "", body) = {
+  set document(title: title)
+  set page(width: 254mm, height: 190.5mm, margin: 0mm)
+  set text(font: ("Liberation Sans", "Arial", "DejaVu Sans"), size: 19pt, fill: pg-navy, lang: "pl", region: "PL", hyphenate: false)
+  set par(leading: 0.5em, spacing: 0.8em, justify: false)
+  set list(marker: text(fill: pg-red)[•], indent: 0pt, body-indent: 0.5em, spacing: 0.65em)
+  show regex("\b([aiouwzAIOWUZ]) "): it => it.text.slice(0, -1) + sym.space.nobreak
+  body
+}
+
+// Slajd otwierający rozdział; ustawia też tytuł w nagłówku kolejnych slajdów
+#let chapter-slide(number, title, authors) = {
+  state("deck-chapter").update(title)
+  page(fill: pg-navy)[
+    #set text(fill: white)
+    #align(center + horizon)[
+      #text(size: 13pt, tracking: 0.12em)[#upper[Rozdział #number]]
+      #v(5mm)
+      #block(width: 80%, text(size: 30pt, weight: "bold")[#title])
+      #v(8mm)
+      #text(size: 14pt)[#authors]
+    ]
+  ]
+}
+
+#let end-slide() = page[
+  #align(center + horizon, image("/assets/images/pg-logo.png", height: 75mm))
+]
+
+#let slide(title, source: none, body) = page(
+  margin: (top: 49mm, bottom: 16mm, x: 14mm),
+  background: {
+    place(top + right, dx: -14mm, dy: 13mm, text(size: 13pt, weight: "bold", fill: pg-navy, context state("deck-chapter").get()))
+    place(top + left, dy: 29mm, block(
+      width: 62%,
+      height: 12.5mm,
+      fill: pg-red,
+      inset: (left: 14mm, right: 5mm),
+      align(horizon, text(size: 17pt, weight: "bold", fill: white, title)),
+    ))
+  },
+  footer: {
+    set text(size: 8.5pt, fill: pg-grey)
+    grid(
+      columns: (1fr, auto),
+      column-gutter: 8mm,
+      if source != none [Źródła: #source],
+      context counter(page).display(),
+    )
+  },
+  body,
+)
+
+#let stat(number, label, size: 36pt) = block(below: 1em)[
+  #block(below: 0.6em, text(size: size, weight: "bold", fill: pg-red)[#number])
+  #text(size: 0.85em)[#label]
+]
+
+#let card(title, body, dark: false, height: auto) = block(
+  width: 100%,
+  height: height,
+  fill: if dark { pg-navy } else { pg-tint },
+  radius: 2.5mm,
+  inset: (x: 5mm, y: 4.5mm),
+  {
+    set text(size: 0.88em, fill: if dark { white } else { pg-navy })
+    set list(marker: text(fill: if dark { white } else { pg-red })[•])
+    block(below: 0.75em, text(size: 1.1em, weight: "bold", fill: if dark { white } else { pg-red })[#title])
+    body
+  },
+)
+
+#let cols(..args) = grid(
+  columns: args.named().at("columns", default: args.pos().map(_ => 1fr)),
+  column-gutter: args.named().at("gutter", default: 7mm),
+  ..args.pos(),
+)
+
+#let lead(body) = block(below: 0.7em, text(size: 1.1em, weight: "bold", fill: pg-red)[#body])
+
+#let framed(path, ..args) = box(stroke: 0.5pt + luma(190), image(path, ..args))
+
+#let data-table(columns: auto, ..cells) = {
+  set text(size: 0.82em)
+  table(
+    columns: columns,
+    stroke: none,
+    inset: (x: 3.5mm, y: 2.6mm),
+    fill: (_, y) => if y == 0 { pg-navy } else if calc.odd(y) { pg-tint } else { white },
+    ..cells,
+  )
+}
+
+#let th(body) = text(fill: white, weight: "bold")[#body]
