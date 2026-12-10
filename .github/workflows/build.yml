@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install academic fonts (STIX Two & Latin Modern)
         run: |
@@ -39,14 +39,14 @@ jobs:
           typst compile main.typ dist/monografia-draft.pdf --input draft=true
 
       - name: Upload PDF artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: monografia-pdf
           path: dist/*.pdf
 
       - name: Publish Release PDF on tag
         if: startsWith(github.ref, 'refs/tags/')
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: |
             dist/monografia.pdf
