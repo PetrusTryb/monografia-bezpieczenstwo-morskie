@@ -55,8 +55,13 @@ System TSVTS, uruchomiony w 2003~r., obejmuje tor wodny o długości 164 mil mor
 Największe porty Europy leżą nad Morzem Północnym. W 2025~r. Rotterdam (#link(<fig-2-2>)[rys. 2.2]) przeładował 428,4~mln~t ładunków, w tym 197,0~mln~t ładunków płynnych, oraz 14,2~mln~TEU @ref-13, Antwerpia-Brugia 266,5~mln~t @ref-14, a Hamburg 114,6~mln~t @ref-15.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch2-rotterdam.jpg", width: 92%)),
-  caption: [Port w Rotterdamie: a) obszar Maasvlakte; b) terminal kontenerowy. Źródło: @ref-16 @ref-17.],
+  subfigures(
+    width: 92%,
+    labels: false,
+    ("/assets/images/ch2-rotterdam-a.jpg", 1.333),
+    ("/assets/images/ch2-rotterdam-b.jpg", 1.333),
+  ),
+  caption: [Port w Rotterdamie: obszar Maasvlakte (po lewej) i terminal kontenerowy (po prawej). Źródło: @ref-16 @ref-17.],
 ) <fig-2-2>
 
 Praca portu zależy od dwóch systemów informatycznych: systemu operacyjnego terminalu (TOS), który planuje pracę suwnic i placów składowych, oraz portowego systemu wymiany danych (PCS), łączącego armatorów, spedytorów, przewoźników i służby celne. Agencja UE ds. Cyberbezpieczeństwa (ENISA) wskazuje, że stały dostęp podmiotów zewnętrznych do zasobów portu, zwłaszcza w środowisku PCS, znacznie powiększa powierzchnię ataku @ref-18. Przykładem takiej podatności był kod PIN uprawniający kierowcę do odbioru kontenera. W Antwerpii-Brugii zastąpił go obowiązkowy od stycznia 2024~r. system _Certified Pick up_ @ref-19: armator generuje cyfrowe prawo zwolnienia kontenera, przekazywane kolejnym firmom w łańcuchu, a terminal wydaje ładunek wyłącznie zidentyfikowanemu przewoźnikowi @ref-20. W Rotterdamie tę funkcję pełni usługa _Secure Chain_ systemu Portbase, w której awizację w terminalu może złożyć tylko upoważniony przewoźnik @ref-21.
@@ -109,8 +114,11 @@ Na Morzu Czarnym firma Ambrey odnotowała w 2026~r. ponad 300 ataków, w któryc
 Statki w strefie działań wojennych często wyłączają AIS lub nadają fałszywe dane, dlatego podstawowym sensorem jest satelitarny radar z syntetyczną aperturą (SAR), niezależny od oświetlenia i zachmurzenia. Satelity Sentinel-1 pracują w paśmie C na częstotliwości 5,405~GHz i w trybie interferometrycznym szerokiego pasa (IW) obrazują pas o szerokości 250~km z rozdzielczością 5~m × 20~m. Docelową konstelację tworzą Sentinel-1C i Sentinel-1D, co daje sześciodniowy cykl powtarzania orbity; oba mają antenę do odbioru AIS @ref-32. Stalowy kadłub odbija sygnał znacznie silniej niż powierzchnia morza. Detektor SUMO, opracowany we Wspólnym Centrum Badawczym Komisji Europejskiej, wyszukuje takie echa metodą stałego poziomu fałszywych alarmów (CFAR): próg detekcji dobiera się do lokalnej jasności tła morskiego, tak aby odsetek fałszywych wykryć pozostawał stały @ref-33. Wykrycia kojarzy się z pozycjami AIS przeliczonymi na chwilę wykonania zobrazowania (#link(<fig-2-3>)[rys. 2.3a]). Echo bez odpowiadającego mu komunikatu wskazuje jednostkę, która nie nadaje, a komunikat bez echa – pozycję sfałszowaną. Rozdzielczość trybu IW pozwala wykryć statek, ale nie rozpoznać jego typu; do tego potrzebne są zobrazowania o rozdzielczości metrowej. Ten sam radar służy do wykrywania rozlewów olejowych (#link(<fig-2-3>)[rys. 2.3b]), opisanego w #link(<sec-2-2-5>)[podrozdziale 2.2.5].
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch2-sar-ais-spill.png", width: 95%)),
-  caption: [Zastosowania radaru SAR: a) kojarzenie wykryć radarowych z pozycjami AIS (schemat); b) rozlew olejowy na północ od Korsyki na zobrazowaniu satelity Sentinel-1 z października 2018~r. Źródło: a) opracowanie z użyciem AI (Claude Fable 5.2) na podstawie @ref-33; b) @ref-34.],
+  subfigures(
+    ("/assets/images/ch2-sar-ais-spill-a.png", 1.255),
+    ("/assets/images/ch2-sar-ais-spill-b.jpg", 1.437),
+  ),
+  caption: [Zastosowania radaru SAR: (a) kojarzenie wykryć radarowych z pozycjami AIS (schemat), (b) rozlew olejowy na północ od Korsyki na zobrazowaniu satelity Sentinel-1 z października 2018~r. Źródło: (a) opracowanie z użyciem AI (Claude Fable 5.2) na podstawie @ref-33, (b) @ref-34.],
 ) <fig-2-3>
 
 === Ochrona infrastruktury podmorskiej <sec-2-2-2>
@@ -148,8 +156,11 @@ Sygnały otwarte GPS L1 C/A i Galileo E1 mają tę samą częstotliwość nośn�
 Rozróżnia się trzy mechanizmy. Zagłuszanie (ang. _jamming_) polega na emisji szumu lub sygnału o przestrajanej częstotliwości, która uniemożliwia śledzenie kodu. Fałszowanie (ang. _spoofing_) to emisja sygnałów o strukturze zgodnej z satelitarnymi, lecz ze zmienionym opóźnieniem lub treścią depeszy nawigacyjnej, przez co odbiornik wyznacza błędną pozycję lub czas. Trzecim mechanizmem jest retransmisja przechwyconego sygnału (ang. _meaconing_) @ref-55. Błąd przenosi się na urządzenia mostka zasilane pozycją GNSS, w tym ECDIS (#link(<fig-2-5>)[rys. 2.5a]) i AIS. Zagłuszanie rozpoznaje się w odbiorniku po spadku stosunku mocy nośnej do gęstości szumu (C/N#sub[0]) i po zmianie nastawy automatycznej regulacji wzmocnienia (ARW) @ref-56. Antena wieloelementowa o sterowanej charakterystyce pozwala ustawić minimum charakterystyki w kierunku źródła zakłóceń albo wiązki w kierunkach satelitów @ref-57.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch2-ecdis-jamming.png", width: 95%)),
-  caption: [Podatność nawigacji statku na zakłócenia: a) stanowisko radaru i systemu ECDIS na mostku; b) obliczona moc sygnału zakłócającego na tle mocy sygnału GPS (propagacja w wolnej przestrzeni, anteny izotropowe). Źródło: a) @ref-58; b) opracowanie z użyciem AI (Claude Fable 5.2) na podstawie @ref-52.],
+  subfigures(
+    ("/assets/images/ch2-ecdis-jamming-a.jpg", 1.24),
+    ("/assets/images/ch2-ecdis-jamming-b.png", 1.734),
+  ),
+  caption: [Podatność nawigacji statku na zakłócenia: (a) stanowisko radaru i systemu ECDIS na mostku, (b) obliczona moc sygnału zakłócającego na tle mocy sygnału GPS (propagacja w wolnej przestrzeni, anteny izotropowe). Źródło: (a) @ref-58, (b) opracowanie z użyciem AI (Claude Fable 5.2) na podstawie @ref-52.],
 ) <fig-2-5>
 
 === Wykrywanie i mapowanie zakłóceń GNSS <sec-2-3-2>
