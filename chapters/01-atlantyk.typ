@@ -133,61 +133,69 @@ Europejska część Atlantyku to jeden z najbardziej ruchliwych akwenów na świ
 
 === EMSA i system CleanSeaNet <sec-1-4-1>
 
-Po katastrofach tankowców _Erika_ (1999) i _Prestige_ (2002) Unia powołała Europejską Agencję Bezpieczeństwa Morskiego (EMSA), ustanowioną rozporządzeniem (WE) nr 1406/2002. Same koszty sprzątania po tych dwóch wyciekach przekroczyły miliard euro. Siedziba agencji znajduje się w Lizbonie, czyli nad samym Atlantykiem.
+Po katastrofie tankowca _Erika_ (1999) Unia powołała Europejską Agencję Bezpieczeństwa Morskiego (EMSA), ustanowioną rozporządzeniem (WE) nr 1406/2002 @ch1-ec-emsa. Kilka miesięcy później katastrofa tankowca _Prestige_ (2002) pokazała, że w Europie brakuje środków do zwalczania dużych rozlewów. Same koszty sprzątania po tych dwóch wyciekach przekroczyły miliard euro @ch1-emsa-brochure. Siedziba agencji znajduje się w Lizbonie, czyli nad samym Atlantykiem @ch1-ec-emsa.
 
-Katastrofy te pokazały, że wycieki trzeba wykrywać szybko, najlepiej zanim ropa dotrze do brzegu. Do tego służy CleanSeaNet, satelitarna usługa wykrywania wycieków ropy działająca od kwietnia 2007 roku. Opiera się na zobrazowaniach radarowych SAR, które działają dzień i noc, niezależnie od mgły i zachmurzenia. Plama ropy jest na nich widoczna jako ciemna linia. Od 2015 roku usługa korzysta z satelitów Sentinel-1, z których pochodzi dziś ponad 85% analizowanych obrazów.
+Katastrofy te pokazały, że wycieki trzeba wykrywać szybko, najlepiej zanim ropa dotrze do brzegu. Do tego służy CleanSeaNet, satelitarna usługa wykrywania wycieków ropy działająca od kwietnia 2007 roku @ch1-emsa-csn-background. Opiera się na zobrazowaniach radarowych SAR, które działają dzień i noc, niezależnie od mgły i zachmurzenia. Plama ropy jest na nich widoczna jako ciemna linia @ref-48 @ref-51. Od 2015 roku usługa korzysta z satelitów Sentinel-1; w 2021 roku pochodziło z nich ponad 85% analizowanych obrazów @ch1-emsa-csn-sentinel.
 
-Gdy na obrazie pojawi się podejrzana plama, państwo nadbrzeżne dostaje alert i może wysłać na miejsce samolot lub statek. Statki widoczne w pobliżu plamy porównuje się z danymi o ruchu statków, co pozwala wskazać prawdopodobnego sprawcę nielegalnego zrzutu (szczegóły zob. #link(<sec-2-2-5>)[podrozdział 2.2.5]). Usługa dostarcza ponad 3000 zobrazowań rocznie, a liczba wykrywanych wycieków przez większość ostatniej dekady malała, co wiąże się z odstraszającym działaniem monitoringu.
+Gdy na obrazie pojawi się podejrzana plama, państwo nadbrzeżne dostaje alert i może wysłać na miejsce samolot lub statek. Statki widoczne w pobliżu plamy porównuje się z danymi o ruchu statków, co pozwala wskazać prawdopodobnego sprawcę nielegalnego zrzutu (szczegóły zob. #link(<sec-2-2-5>)[podrozdział 2.2.5]). Usługa dostarcza ponad 3000 zobrazowań rocznie, a liczba wykrywanych wycieków przez większość ostatniej dekady malała, co wiąże się z odstraszającym działaniem monitoringu @ref-48 @ref-51.
 
 #figure(
   box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-emsa-timeline.png", width: 95%)),
-  caption: [Najważniejsze wydarzenia prowadzące do powstania satelitarnego systemu wykrywania wycieków ropy w Europie. Źródło: ilustracja wygenerowana przez AI (Claude Sonnet 5.5).],
+  caption: [Najważniejsze wydarzenia prowadzące do powstania satelitarnego systemu wykrywania wycieków ropy w Europie. Źródło: opracowanie z użyciem AI (Claude Sonnet 5.5) na podstawie @ch1-ec-emsa @ch1-emsa-brochure @ch1-emsa-csn-background.],
 ) <fig-1-4>
 
 === Frontex, EUROSUR i szlak kanaryjski <sec-1-4-2>
 
-Drugim dużym problemem tej części Atlantyku jest nielegalna migracja. Ludzie z Senegalu, Mauretanii, Mali czy Gwinei płyną drewnianymi łodziami (tzw. _cayuco_) do Wysp Kanaryjskich, często ponad 1500~km przez otwarty ocean. W 2024 roku dotarło tam rekordowe 46 843 osób. Szlak należy do najbardziej śmiertelnych na świecie: organizacja Caminando Fronteras szacuje, że w 2024 roku zginęło na nim ponad 10 tysięcy osób.
+Drugim dużym problemem tej części Atlantyku jest nielegalna migracja. Ludzie z Senegalu, Mauretanii, Mali czy Gwinei płyną drewnianymi łodziami (tzw. _cayuco_) do Wysp Kanaryjskich, często ponad 1500~km przez otwarty ocean. W 2024 roku dotarło tam rekordowe 46 843 osób @ch1-arabnews-canary-2024. Szlak należy do najbardziej śmiertelnych na świecie: organizacja Caminando Fronteras szacuje, że w 2024 roku w drodze do Hiszpanii zginęło lub zaginęło ponad 10 tysięcy osób, w zdecydowanej większości na szlaku atlantyckim @ch1-aljazeera-caminando.
 
-Granic zewnętrznych UE pilnuje Frontex. Państwa wymieniają się informacjami przez system EUROSUR, a od 2015 roku Frontex prowadzi też komponent nadzoru granic w programie Copernicus. Z jego produktów na Atlantyku najważniejsze są:
+Granic zewnętrznych UE pilnuje Frontex. Państwa wymieniają się informacjami przez system EUROSUR (zob. #link(<sec-2-2-4>)[podrozdział 2.2.4]), a od 2015 roku Frontex prowadzi też komponent nadzoru granic w programie Copernicus @ch1-frontex-copernicus. Z jego produktów na Atlantyku najważniejsze są @ch1-copernicus-css-border:
 
 - monitoring wybrzeży w krajach wyjazdu, czyli zdjęcia optyczne plaż, na których widać np. przygotowane łodzie,
 - wykrywanie statków: SAR wykrywa jednostkę, zdjęcie optyczne pozwala ją rozpoznać, a wynik porównuje się z AIS i LRIT,
 - wykrywanie anomalii, np. nagłej zmiany kursu lub wyłączenia nadajnika.
 
-Łodzie migrantów nie mają AIS, więc bez satelitów są praktycznie niewidoczne. Informacja trafia do służb najpóźniej godzinę po wykonaniu zdjęcia, dzięki czemu hiszpańskie Salvamento Marítimo może szybciej wysłać pomoc.
+Łodzie migrantów nie mają AIS, więc bez satelitów są praktycznie niewidoczne. Informacja z zobrazowań trafia do służb w krótkim czasie, dzięki czemu hiszpańskie Salvamento Marítimo może szybciej wysłać pomoc.
 
-W 2025 roku liczba przybyłych spadła o 62%, do 17 788 osób. Frontex wiąże to jednak głównie z porozumieniami UE z Mauretanią, Senegalem i Marokiem. Satelity nie zatrzymują migracji, ale pomagają szybciej znajdować łodzie i ratować ludzi.
+W 2025 roku liczba przybyłych spadła o 62%, do 17 788 osób @ch1-arabnews-spain-2025. Frontex wiąże to jednak głównie z porozumieniami UE z Mauretanią, Senegalem i Marokiem @ref-45. Satelity nie zatrzymują migracji, ale pomagają szybciej znajdować łodzie i ratować ludzi.
 
 #figure(
   box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-atlantic-threats-map.png", width: 82%)),
-  caption: [Główne zagrożenia w europejskiej części Atlantyku i siedziby instytucji. Źródło: ilustracja wygenerowana przez AI (Claude Opus 5.5).],
+  caption: [Główne zagrożenia w europejskiej części Atlantyku i siedziby instytucji. Źródło: opracowanie z użyciem AI (Claude Opus 5.5) na podstawie @ref-05.],
 ) <fig-1-5>
 
 === MAOC-N – zwalczanie przemytu narkotyków <sec-1-4-3>
 
-Przez Atlantyk biegnie główna droga kokainy z Ameryki Południowej do Europy, bezpośrednio do Hiszpanii i Portugalii albo przez Afrykę Zachodnią. Do walki z tym przemytem w 2007 roku powstało w Lizbonie MAOC-N (_Maritime Analysis and Operations Centre – Narcotics_). Założyło je siedem państw: Irlandia, Holandia, Hiszpania, Włochy, Portugalia, Francja i Wielka Brytania, a w 2024 roku dołączyły Niemcy. Centrum nie ma własnych okrętów. Analizuje informacje wywiadowcze i koordynuje działania, a statki zatrzymują krajowe marynarki, policja i służby celne.
+Przez Atlantyk biegnie główna droga kokainy z Ameryki Południowej do Europy, bezpośrednio do Hiszpanii i Portugalii albo przez Afrykę Zachodnią. Do walki z tym przemytem w 2007 roku powstało w Lizbonie MAOC-N (_Maritime Analysis and Operations Centre – Narcotics_) @ch1-ec-maocn. Założyło je siedem państw: Irlandia, Holandia, Hiszpania, Włochy, Portugalia, Francja i Wielka Brytania, a w 2024 roku dołączyły Niemcy i Belgia @ch1-maocn-germany @ch1-maocn-accession. Centrum nie ma własnych okrętów. Analizuje informacje wywiadowcze i koordynuje działania, a statki zatrzymują krajowe marynarki, policja i służby celne. W 2023 roku w UE przejęto 419 ton kokainy, z czego 80 ton przy udziale MAOC-N @ch1-ec-maocn.
 
-W 2023 roku w UE przejęto 419 ton kokainy, z czego 80 ton w operacjach wspieranych przez MAOC-N. Rekordem centrum jest ponad 10 ton przejętych przez Francuzów w Zatoce Gwinejskiej. W takich operacjach pomagają dane z usługi Copernicus Maritime Surveillance prowadzonej przez EMSA. W 2017 roku hiszpańskie służby, współpracując m.in. z amerykańską DEA i brytyjską NCA, wykorzystały obrazy SAR do znalezienia statku płynącego z Ameryki Południowej. Zatrzymano go na południowy zachód od Wysp Kanaryjskich z około 2,4 tony kokainy na pokładzie.
+W takich operacjach pomagają dane z usługi Copernicus Maritime Surveillance prowadzonej przez EMSA (zob. #link(<sec-2-4-2>)[podrozdział 2.4.2]). W 2017 roku hiszpańskie służby, współpracując m.in. z amerykańską DEA i brytyjską NCA, wykorzystały obrazy SAR do znalezienia statku płynącego z Ameryki Południowej. Zatrzymano go na południowy zachód od Wysp Kanaryjskich z około 2,4 tony kokainy na pokładzie @ch1-emsa-cms-ali-primera.
 
-Po drugiej stronie oceanu podobną rolę pełni amerykańskie JIATF South (#link(<sec-1-3>)[podrozdział 1.3]). Obie instytucje zwalczają ten sam przemyt na dwóch końcach szlaku.
+Po drugiej stronie oceanu podobną rolę pełni amerykańskie JIATF South (#link(<sec-1-3-3>)[podrozdział 1.3.3]). Obie instytucje zwalczają ten sam przemyt na dwóch końcach szlaku.
 
 #figure(
   box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-maocn-flow.png", width: 95%)),
-  caption: [Schemat wykorzystania danych satelitarnych w operacji przeciwko przemytowi narkotyków. Źródło: ilustracja wygenerowana przez AI (Claude Opus 5.5).],
+  caption: [Schemat wykorzystania danych satelitarnych w operacji przeciwko przemytowi narkotyków. Źródło: opracowanie z użyciem AI (Claude Opus 5.5).],
 ) <fig-1-6>
 
 === NATO i ochrona infrastruktury podmorskiej <sec-1-4-4>
 
 Po dnie Atlantyku biegną kable światłowodowe łączące Europę z Ameryką Północną, przez które płynie większość danych między kontynentami. Po wybuchach na Nord Stream w 2022 roku ich ochrona stała się jednym z priorytetów NATO (incydenty na Bałtyku opisano w #link(<sec-2-2-2>)[podrozdziale 2.2.2]).
 
-W 2023 roku NATO zdecydowało o utworzeniu centrum ds. bezpieczeństwa infrastruktury podmorskiej. Jens Stoltenberg mówił wtedy, że rosyjskie statki mapują zachodnią infrastrukturę na dnie morza. Centrum ruszyło w maju 2024 roku w Northwood pod Londynem, przy dowództwie morskim NATO (MARCOM), i ma m.in. stworzyć system nadzoru dla części Atlantyku, Morza Północnego i Bałtyku. Wielka Brytania wskazywała też rosyjski statek _Yantar_, który przebywał nad jej kablami.
+W 2023 roku NATO zdecydowało o utworzeniu centrum ds. bezpieczeństwa infrastruktury podmorskiej. Centrum ruszyło w maju 2024 roku w Northwood pod Londynem, przy dowództwie morskim NATO (MARCOM), i ma m.in. stworzyć system nadzoru dla części Atlantyku, Morza Północnego i Bałtyku @ch1-nato-nmcscui.
 
-Satelity nie widzą kabli leżących kilka kilometrów pod wodą, ale widzą statki nad nimi. Połączenie AIS i SAR pozwala zauważyć jednostki, które długo stoją lub płyną bardzo wolno nad trasą kabla albo wyłączyły nadajnik. To sygnał do wysłania okrętu lub samolotu patrolowego. Europa korzysta tu też z danych amerykańskich, więc w tym obszarze rozwiązania obu stron mocno się przenikają.
+Satelity nie widzą kabli leżących kilka kilometrów pod wodą, ale widzą statki nad nimi. Połączenie AIS i SAR pozwala zauważyć jednostki, które długo stoją lub płyną bardzo wolno nad trasą kabla albo wyłączyły nadajnik. To sygnał do wysłania okrętu lub samolotu patrolowego. Podobny system nadzoru, Nordic Warden, działa w Northwood w ramach JEF (#link(<sec-2-2-2>)[podrozdział 2.2.2]).
 
 #summary-box(title: "Podsumowanie rozdziału 1")[
-  Atlantyk jest zbyt duży, żeby nadzorować go wyłącznie z brzegu, okrętami czy samolotami, dlatego podstawą jego bezpieczeństwa stały się technologie satelitarne: systemy śledzenia statków (S-AIS, LRIT, VMS), radar SAR oraz zobrazowania optyczne.
+  Ocean Atlantycki jest zbyt rozległy, aby nadzorować go wyłącznie z brzegu, okrętami czy samolotami, dlatego podstawą jego bezpieczeństwa stały się technologie satelitarne: systemy śledzenia statków (S-AIS, LRIT, VMS), radar SAR, zobrazowania optyczne, łączność satelitarna i system Cospas-Sarsat (#link(<sec-1-2>)[podrozdział 1.2]). Zarówno w Stanach Zjednoczonych, jak i w Europie zadania te dzieli między siebie kilka instytucji: w USA m.in. US Coast Guard, NGA, JIATF South i NOAA, a w Europie EMSA, Frontex, MAOC-N i NATO, których wspólnym zapleczem jest program Copernicus.
 
-  Stany Zjednoczone i Europa korzystają z podobnych narzędzi, ale inaczej dzielą zadania. W USA dużą część z nich skupia US Coast Guard, a w Europie są rozłożone między EMSA, Frontex, MAOC-N i NATO, których wspólnym zapleczem jest program Copernicus. Obie strony ściśle przy tym współpracują, np. w ramach NATO i przy zwalczaniu przemytu kokainy.
+  W ostatnich latach technologie te wyraźnie się rozwinęły. Konstelację Sentinel-1 uzupełniły satelity Sentinel-1C (2024) i Sentinel-1D (2025) z odbiornikami AIS @ch1-esa-sentinel-1d @ref-32, komercyjne konstelacje SAR pozwalają obserwować ten sam akwen kilka razy na dobę (#link(<sec-4-3-2>)[podrozdział 4.3.2]), a algorytmy sztucznej inteligencji automatycznie wykrywają na zobrazowaniach statki niewidoczne w AIS (#link(<sec-1-2-3>)[podrozdział 1.2.3]). Bezpieczną łączność dla służb zapewnia od 2026 r. GOVSATCOM, a od około 2030 r. ma ją zapewniać konstelacja IRIS#super[2] @ref-91 @ref-92 (#link(<sec-2-4-4>)[podrozdział 2.4.4]).
 
-  Dzięki obserwacji satelitarnej widoczna jest powierzchnia tylko w chwili wykonania zdjęcia, a statki prowadzące nielegalną działalność często wyłączają swoje systemy współpracujące z systemem AIS. Łączenie wielu źródeł danych i szybkie przekazanie informacji służbom jest istotnym elementem nowoczesnego zabezpieczania zasobów przed różnymi zagrożeniami.
+  Same technologie nie wystarczą jednak bez współpracy państw. Opisane przykłady pokazują, że skuteczny jest przede wszystkim wspólny nadzór morski, w którym dane z satelitów, okrętów, samolotów i służb różnych krajów szybko trafiają do tych, którzy mogą zareagować. W kolejnych latach należy:
+
+  - rozwijać wymianę informacji między służbami cywilnymi i wojskowymi, m.in. w środowisku CISE (#link(<sec-2-4-3>)[podrozdział 2.4.3]),
+  - zacieśniać współpracę UE z NATO i Stanami Zjednoczonymi, ponieważ przemyt kokainy czy zagrożenia dla kabli dotyczą obu stron Atlantyku,
+  - chronić infrastrukturę podmorską, łącząc dane satelitarne z czujnikami podwodnymi i dronami, zgodnie z unijnym planem działania w sprawie bezpieczeństwa kabli z 2025 r. @ch1-ec-cable-security,
+  - współpracować z państwami Afryki Zachodniej, z których wypływają łodzie z migrantami i przez które prowadzą szlaki przemytu,
+  - zwiększać odporność systemów nawigacji i łączności na zakłócenia (#link(<sec-2-3-5>)[podrozdział 2.3.5]).
+
+  Ocean Atlantycki jest zbyt duży, aby jedno państwo mogło go samodzielnie kontrolować. Przyszłość jego bezpieczeństwa zależy więc od tego, na ile wspólny nadzór morski połączy dane i działania państw po obu stronach oceanu.
 ]
