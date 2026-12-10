@@ -65,6 +65,116 @@ ch1-esa-surveillance:
   date: 2011
   url: https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2011/07/satellites_for_maritime_surveillance/9918984-2-eng-GB/Satellites_for_maritime_surveillance_pillars.jpg
 
+# --- Źródła z podrozdziału 1.4 i podsumowania rozdziału 1 ---
+
+ch1-ec-emsa:
+  type: reference
+  title: "European Maritime Safety Agency (EMSA)"
+  author: "Komisja Europejska – DG MOVE"
+  url: https://transport.ec.europa.eu/transport-modes/maritime/european-maritime-safety-agency-emsa_en
+
+ch1-emsa-brochure:
+  type: report
+  title: "EMSA brochure"
+  author: "EMSA"
+  date: 2009
+  url: https://emsa.europa.eu/about/download/90/14/23.html
+
+ch1-emsa-csn-background:
+  type: reference
+  title: "CleanSeaNet – Background"
+  author: "EMSA"
+  url: https://www.emsa.europa.eu/csn-menu/csn-background/
+
+ch1-emsa-csn-sentinel:
+  type: report
+  title: "Maritime surveillance service for pollution prevention: Detecting oil pollution from space"
+  author: "EMSA"
+  date: 2021
+  url: https://www.emsa.europa.eu/tags/download/6453/4322/23.html
+
+ch1-arabnews-canary-2024:
+  type: report
+  title: "Canary Islands received record 46,843 migrants in 2024"
+  author: "Arab News / AFP"
+  date: 2025-01-03
+  url: https://www.arabnews.com/node/2585182/world
+
+ch1-aljazeera-caminando:
+  type: report
+  title: "Record number of migrants died in attempt to reach Spain this year"
+  author: "Al Jazeera"
+  date: 2024-12-26
+  url: https://www.aljazeera.com/news/2024/12/26/record-number-of-migrants-died-in-attempt-to-reach-spain-this-year
+
+ch1-arabnews-spain-2025:
+  type: report
+  title: "Migrant entries into Spain drop over 40 percent in 2025"
+  author: "Arab News / AFP"
+  date: 2026
+  url: https://www.arabnews.com/node/2628169/world
+
+ch1-frontex-copernicus:
+  type: reference
+  title: "Copernicus programme"
+  author: "Frontex"
+  url: https://www.frontex.europa.eu/what-we-do/copernicus-programme
+
+ch1-copernicus-css-border:
+  type: reference
+  title: "Copernicus Security Service – Border Surveillance"
+  author: "Copernicus In Situ Component"
+  url: https://insitu.copernicus.eu/FactSheets/CSS_Border_Surveillance
+
+ch1-ec-maocn:
+  type: report
+  title: "Maritime Analysis and Operations Centre for Narcotics: the EU-funded project disrupting the international drug trade"
+  author: "Komisja Europejska – DG HOME"
+  date: 2025-12-18
+  url: https://home-affairs.ec.europa.eu/news/maritime-analysis-and-operations-centre-narcotics-eu-funded-project-disrupting-international-drug-2025-12-18_en
+
+ch1-maocn-accession:
+  type: report
+  title: "MAOC-N hosts official accession ceremony of Belgium and Germany to the Centre"
+  author: "MAOC-N"
+  date: 2024
+  url: https://maoc.eu/maoc-n-hosts-official-accession-ceremony-of-belgium-and-germany-to-the-centre-official-accession-document-signed-in-lisbon/
+
+ch1-maocn-germany:
+  type: report
+  title: "MAOC-N Welcomes Germany as its Newest Partner Country"
+  author: "MAOC-N"
+  date: 2024
+  url: https://maoc.eu/maoc-n-welcomes-germany-as-its-newest-partner-country/
+
+ch1-emsa-cms-ali-primera:
+  type: report
+  title: "Copernicus Maritime Surveillance – Customs activities use case: Apprehending the Ali Primera"
+  author: "EMSA"
+  date: 2020
+  url: https://www.emsa.europa.eu/publications/leaflets/download/6266/3991/23.html
+
+ch1-nato-nmcscui:
+  type: report
+  title: "NATO officially launches new Maritime Centre for Security of Critical Undersea Infrastructure"
+  author: "NATO MARCOM"
+  date: 2024-05-28
+  url: https://mc.nato.int/media-centre/news/2024/nato-officially-launches-new-nmcscui
+
+ch1-esa-sentinel-1d:
+  type: report
+  title: "Sentinel-1D reaches orbit on Ariane 6"
+  author: "ESA"
+  date: 2025-11-04
+  url: https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Sentinel-1D_reaches_orbit_on_Ariane_6
+
+ch1-ec-cable-security:
+  type: report
+  title: "Joint Communication to strengthen the security and resilience of submarine cables (EU Action Plan on Cable Security)"
+  author: "Komisja Europejska – DG CONNECT"
+  date: 2025-02-21
+  url: https://digital-strategy.ec.europa.eu/en/library/eu-action-plan-cable-security-joint-communication
+
 # --- Źródła z rozdziału 2 (dawne [1]–[92]) ---
 
 ref-01:
