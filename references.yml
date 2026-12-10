@@ -1,5 +1,5 @@
 # Ujednolicona bibliografia monografii (format Hayagriva YAML)
-# Zawiera źródła z rozdziału 1 (dotychczasowe odnośniki URL) oraz pełną bibliografię rozdziału 2 ([1]–[97]).
+# Zawiera źródła z rozdziału 1 (ch1-*), pełną bibliografię rozdziału 2 (ref-01–ref-97) oraz źródła z rozdziału 3 (ch3-*).
 
 # --- Źródła z rozdziału 1 ---
 
@@ -916,3 +916,168 @@ ref-97:
   author: "IMO"
   date: 2026
   url: https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/Temporary-MSC-111.aspx
+
+# --- Źródła z rozdziału 3 ---
+
+ch3-csis-taiwan-trade:
+  type: report
+  title: "Crossroads of Commerce: How the Taiwan Strait Propels the Global Economy"
+  author: ["Funaiole, M. P.", "Hart, B.", "Peng, D.", "Lin, B.", "Verschuur, J."]
+  publisher: "CSIS ChinaPower Project"
+  date: 2024
+  url: https://chinapower.csis.org/analysis/crossroads-of-commerce-taiwan-strait-global-economy/
+
+ch3-un-unclos:
+  type: legislation
+  title: "United Nations Convention on the Law of the Sea of 10 December 1982 – Overview and full text"
+  author: "United Nations (DOALOS)"
+  date: 1982
+  url: https://www.un.org/depts/los/convention_agreements/convention_overview_text.htm
+
+ch3-cfr-scs:
+  type: report
+  title: "Territorial Disputes in the South China Sea"
+  author: "Council on Foreign Relations (CFR)"
+  date: 2026
+  url: https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea
+
+ch3-amti-island-tracker:
+  type: reference
+  title: "Island Tracker"
+  author: "CSIS Asia Maritime Transparency Initiative (AMTI)"
+  url: https://amti.csis.org/island-tracker/
+
+ch3-fao-iuu:
+  type: reference
+  title: "Illegal, Unreported and Unregulated (IUU) fishing"
+  author: "FAO"
+  url: https://www.fao.org/in-action/illegal-unreported-and-unregulated-fishing/en
+
+ch3-amti-militia:
+  type: report
+  title: "Pulling Back the Curtain on China’s Maritime Militia"
+  author: ["Poling, G. B.", "Mallory, T. G.", "Prétat, H."]
+  publisher: "CSIS Asia Maritime Transparency Initiative (AMTI) / C4ADS"
+  date: 2021
+  url: https://amti.csis.org/pulling-back-the-curtain-on-chinas-maritime-militia/
+
+ch3-paolo-nature-2024:
+  type: article
+  title: "Satellite mapping reveals extensive industrial activity at sea"
+  author: "F. S. Paolo i in."
+  date: 2024
+  parent:
+    type: periodical
+    title: "Nature"
+    volume: 625
+  page-range: 85-91
+  serial-number:
+    doi: 10.1038/s41586-023-06825-8
+
+ch3-esa-planetscope:
+  type: reference
+  title: "PlanetScope – Mission Overview"
+  author: "ESA Earth Online"
+  url: https://earth.esa.int/eogateway/missions/planetscope
+
+ch3-esa-pleiades:
+  type: reference
+  title: "Pléiades – Mission Overview"
+  author: "ESA Earth Online"
+  url: https://earth.esa.int/eogateway/missions/pleiades
+
+ch3-esa-worldview:
+  type: reference
+  title: "WorldView Series – Mission Overview"
+  author: "ESA Earth Online"
+  url: https://earth.esa.int/eogateway/missions/worldview-series
+
+ch3-iceye-mda:
+  type: reference
+  title: "Maritime Domain Awareness"
+  author: "ICEYE"
+  url: https://www.iceye.com/solutions/defense-and-intelligence/maritime-domain-awareness
+
+ch3-capella-mda:
+  type: reference
+  title: "Maritime Awareness & Monitoring"
+  author: "Capella Space"
+  url: https://www.capellaspace.com/solutions/maritime-awareness/
+
+ch3-he360:
+  type: reference
+  title: "Space-Based RF Data & Maritime Analytics"
+  author: "HawkEye 360"
+  url: https://www.he360.com
+
+ch3-unseenlabs:
+  type: reference
+  title: "Space-Based RF Detection for Maritime Surveillance"
+  author: "Unseenlabs"
+  url: https://unseenlabs.com
+
+ch3-noaa-dvorak:
+  type: reference
+  title: "Tropical Cyclone Products and Dvorak Technique"
+  author: "NOAA / NESDIS Office of Satellite and Product Operations (OSPO)"
+  url: https://www.ospo.noaa.gov/Products/ocean/tropical/
+
+ch3-jma-himawari:
+  type: reference
+  title: "Himawari Real-Time Image – Meteorological Satellite Center"
+  author: "Japan Meteorological Agency (JMA)"
+  url: https://www.data.jma.go.jp/mscweb/data/himawari/index.html
+
+ch3-eumetsat-mtg:
+  type: reference
+  title: "Using Meteosat Third Generation Data"
+  author: "EUMETSAT"
+  url: https://user.eumetsat.int/resources/user-guides/using-meteosat-third-generation-data
+
+ch3-eumetsat-metop:
+  type: reference
+  title: "Metop Overview Guide"
+  author: "EUMETSAT"
+  url: https://user.eumetsat.int/resources/user-guides/metop-overview-guide
+
+ch3-nasa-gpm:
+  type: reference
+  title: "Global Precipitation Measurement (GPM) Mission"
+  author: "NASA"
+  url: https://gpm.nasa.gov/
+
+ch3-disasters-charter:
+  type: reference
+  title: "About the Charter – Satellite Imagery for Disaster Response"
+  author: "International Charter ‘Space and Major Disasters’"
+  url: https://www.disasterscharter.org/
+
+ch3-csa-radarsat:
+  type: reference
+  title: "RADARSAT Constellation Mission"
+  author: "Canadian Space Agency (CSA)"
+  url: https://www.asc-csa.gc.ca/eng/satellites/radarsat/
+
+ch3-asi-cosmo-skymed:
+  type: reference
+  title: "COSMO-SkyMed"
+  author: "Italian Space Agency (ASI)"
+  url: https://www.asi.it/en/earth-science/cosmo-skymed/
+
+ch3-noaa-coral:
+  type: reference
+  title: "NOAA Coral Reef Watch – Satellite Monitoring and Modeled Outlooks"
+  author: "NOAA"
+  url: https://coralreefwatch.noaa.gov/
+
+ch3-telegeography-cables:
+  type: reference
+  title: "Submarine Cable Frequently Asked Questions"
+  author: "TeleGeography"
+  url: https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions
+
+ch3-icpc:
+  type: reference
+  title: "Submarine Cable Protection – Recommendations and Resources"
+  author: "International Cable Protection Committee (ICPC)"
+  url: https://www.iscpc.org
