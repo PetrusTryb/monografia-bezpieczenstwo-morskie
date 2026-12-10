@@ -113,7 +113,7 @@
     hyphenate: true,
   )
   show math.equation: set text(font: ("STIX Two Math", "Latin Modern Math"))
-  show raw: set text(font: ("Latin Modern Mono", "Noto Sans Mono"), size: 8.8pt)
+  show raw: set text(font: ("Latin Modern Mono", "DejaVu Sans Mono"), size: 8.8pt)
 
   set par(
     justify: true,
@@ -368,7 +368,7 @@
 #let deck(title: "", body) = {
   set document(title: title)
   set page(width: 254mm, height: 190.5mm, margin: 0mm)
-  set text(font: ("Liberation Sans", "Arial", "DejaVu Sans"), size: 20pt, fill: pg-navy, lang: "pl", region: "PL", hyphenate: false)
+  set text(font: ("Liberation Sans", "DejaVu Sans"), size: 20pt, fill: pg-navy, lang: "pl", region: "PL", hyphenate: false)
   set par(leading: 0.5em, spacing: 0.8em, justify: false)
   set list(marker: text(fill: pg-red)[•], indent: 0pt, body-indent: 0.5em, spacing: 0.65em)
   show regex("\b([aiouwzAIOWUZ]) "): it => it.text.slice(0, -1) + sym.space.nobreak
