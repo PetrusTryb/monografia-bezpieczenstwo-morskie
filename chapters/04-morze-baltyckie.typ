@@ -69,7 +69,7 @@ Monitoring żeglugi bazuje na systemach automatycznej identyfikacji statków AIS
 Pozyskiwane dane satelitarne są łączone z infrastrukturą brzegową, lotniczą i nawodną Straży Granicznej. Główny element nadzoru wybrzeża stanowi Zautomatyzowany System Radarowego Nadzoru (ZSRN), obejmujący sieć brzegowych radarów i głowic optoelektronicznych z kamerami termowizyjnymi. Wsparcie z powietrza zapewnia lotnictwo SG wyposażone w system MSS 6000, a na morzu – jednostki pływające. Informacje ze wszystkich sensorów integrowane są w Systemie Wymiany Informacji Bezpieczeństwa Żeglugi (SWIBŻ) oraz Centrum Bezpieczeństwa Morskiego (CBM).
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch4-polish-institutions.png", width: 92%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch4-polish-institutions.jpg", width: 92%)),
   caption: [Krajowa architektura monitoringu bezpieczeństwa Morza Bałtyckiego z udziałem służb i instytucji badawczych. Źródło: ilustracja wygenerowana przez ChatGPT (model GPT-6).],
 ) <fig-4-2>
 
@@ -141,7 +141,7 @@ Jego główne cele operacyjne obejmują:
 - Otwartą dystrybucję danych: publikację map tematycznych i szeregów czasowych dla służb morskich, administracji, jednostek badawczych oraz społeczeństwa.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch4-satbaltyk-portal.png", width: 92%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch4-satbaltyk-portal.jpg", width: 92%)),
   caption: [Interfejs portalu systemu SatBałtyk z przykładową wizualizacją wysokości fali znacznej oraz średniego kierunku falowania (model BaltWave) dla Morza Bałtyckiego.],
 ) <fig-4-3>
 

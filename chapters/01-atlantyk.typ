@@ -48,7 +48,7 @@ Międzynarodowa Organizacja Morska (IMO) to agencja podległa Organizacji Narod�
 Zapewnienie bezpieczeństwa na rozległych wodach Oceanu Atlantyckiego wymaga wykorzystania zaawansowanych technologii kosmicznych i satelitarnych, ponieważ naziemne radary oraz stacje brzegowe mają ograniczony zasięg i nie obejmują pełnego oceanu. Współczesny nadzór morski opiera się na komplementarnym połączeniu systemów śledzenia, teledetekcji, wywiadu radioelektronicznego, łączności oraz analityki danych, co pozwala na budowanie świadomości sytuacyjnej na morzu (_Maritime Domain Awareness_) w czasie zbliżonym do rzeczywistego. W niniejszym podrozdziale omówiono kluczowe rozwiązania technologiczne umożliwiające monitorowanie tak rozległego akwenu.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-sat-ais.png", width: 88%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-sat-ais.jpg", width: 88%)),
   caption: [Koncepcja satelitarnego odbioru sygnałów systemu automatycznej identyfikacji statków (S-AIS). Źródło: @ch1-esa-satais.],
 ) <fig-1-1>
 
@@ -59,7 +59,7 @@ Podstawową warstwę nadzoru nad ruchem morskim na Atlantyku tworzą satelitarne
 - VMS (_Vessel Monitoring System_) – system przeznaczony do stałego nadzoru nad jednostkami rybackimi, odgrywający kluczową rolę w ochronie zasobów morskich oraz zwalczaniu nielegalnych, nieraportowanych i nieuregulowanych połowów (IUU) na wodach atlantyckich.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-maritime-surveillance.png", width: 88%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-maritime-surveillance.jpg", width: 88%)),
   caption: [Wykorzystanie konstelacji satelitarnych w nadzorze morskim. Źródło: @ch1-esa-surveillance.],
 ) <fig-1-2>
 
@@ -100,7 +100,7 @@ Wykorzystanie uczenia maszynowego (_Machine Learning_) pozwala ponadto na ciąg�
 United States Coast Guard (USCG), czyli amerykańska Straż Przybrzeżna, jest federalną formacją, która odpowiada za bezpieczeństwo morskie Stanów Zjednoczonych. Do jej obowiązków należy nadzorowanie ruchu statków, prowadzenie akcji poszukiwawczo-ratowniczych, ochrona wód terytorialnych, przeciwdziałanie nielegalnym połowom oraz zwalczanie przemytu. Ze względu na rozległość obszarów morskich Atlantyku, wykorzystywane są nowoczesne technologie satelitarne, które mają na celu ułatwienie monitorowania sytuacji na oceanie.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-uscg.png", width: 92%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-uscg.jpg", width: 92%)),
   caption: [Najważniejsze aspekty wykorzystania technologii satelitarnych przez US Coast Guard. Źródło: ilustracja wygenerowana za pomocą AI (GPT-6).],
 ) <fig-1-3>
 
