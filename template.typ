@@ -60,17 +60,17 @@
   )
 }
 
-// Rysunek złożony z paneli o równej wysokości; `labels: true` podpisuje je (a), (b), ...
-// `panels` to pary (ścieżka, proporcja szerokości do wysokości obrazu)
-#let subfigures(width: 95%, gutter: 8pt, labels: true, ..panels) = {
+// Rysunek złożony z paneli o równej wysokości, każdy z własnym podpisem.
+// `panels` to trójki (ścieżka, proporcja szerokości do wysokości obrazu, podpis)
+#let subfigures(width: 95%, gutter: 8pt, ..panels) = {
   let items = panels.pos()
   block(width: width, grid(
     columns: items.map(p => p.at(1) * 1fr),
     column-gutter: gutter,
-    row-gutter: 4pt,
-    align: center,
+    row-gutter: 5pt,
+    align: center + top,
     ..items.map(p => box(stroke: 0.4pt + hairline, inset: 2pt, image(p.at(0), width: 100%))),
-    ..if labels { range(items.len()).map(i => text(size: 8.8pt, fill: muted)[(#numbering("a", i + 1))]) },
+    ..items.map(p => par(justify: false, leading: 0.45em, text(size: 8.8pt, fill: muted, hyphenate: false, p.at(2)))),
   ))
 }
 
