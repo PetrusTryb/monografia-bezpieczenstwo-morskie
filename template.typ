@@ -60,6 +60,20 @@
   )
 }
 
+// Rysunek złożony z paneli o równej wysokości; `labels: true` podpisuje je (a), (b), ...
+// `panels` to pary (ścieżka, proporcja szerokości do wysokości obrazu)
+#let subfigures(width: 95%, gutter: 8pt, labels: true, ..panels) = {
+  let items = panels.pos()
+  block(width: width, grid(
+    columns: items.map(p => p.at(1) * 1fr),
+    column-gutter: gutter,
+    row-gutter: 4pt,
+    align: center,
+    ..items.map(p => box(stroke: 0.4pt + hairline, inset: 2pt, image(p.at(0), width: 100%))),
+    ..if labels { range(items.len()).map(i => text(size: 8.8pt, fill: muted)[(#numbering("a", i + 1))]) },
+  ))
+}
+
 // Formatowanie tabel w stylu akademickim (booktabs)
 #let academic-table(columns: auto, align: left, ..children) = {
   set text(size: 8.8pt, hyphenate: false)
@@ -143,9 +157,9 @@
   }
 
   show heading.where(level: 2): it => {
-    v(1.1em, weak: true)
+    v(1.6em, weak: true)
     block(
-      below: 0.45em,
+      below: 0.8em,
       sticky: true,
       text(size: 12.5pt, weight: "bold", fill: ink, hyphenate: false)[
         #if it.numbering != none {
@@ -158,9 +172,9 @@
   }
 
   show heading.where(level: 3): it => {
-    v(0.85em, weak: true)
+    v(1.25em, weak: true)
     block(
-      below: 0.35em,
+      below: 0.7em,
       sticky: true,
       text(size: 10.8pt, weight: "semibold", fill: navy, hyphenate: false)[
         #if it.numbering != none {
@@ -283,10 +297,11 @@
     strong(text(fill: ink)[#it])
   }
   show outline.entry.where(level: 2): it => {
-    v(0.2em, weak: true)
+    v(0.9em, weak: true)
     it
   }
   show outline.entry.where(level: 3): it => {
+    v(0.62em, weak: true)
     text(size: 9.2pt, fill: muted)[#it]
   }
 

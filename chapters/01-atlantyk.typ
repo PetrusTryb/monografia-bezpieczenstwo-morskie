@@ -48,18 +48,18 @@ Międzynarodowa Organizacja Morska (IMO) to agencja podległa Organizacji Narod�
 Zapewnienie bezpieczeństwa na rozległych wodach Oceanu Atlantyckiego wymaga wykorzystania zaawansowanych technologii kosmicznych i satelitarnych, ponieważ naziemne radary oraz stacje brzegowe mają ograniczony zasięg i nie obejmują pełnego oceanu. Współczesny nadzór morski opiera się na komplementarnym połączeniu systemów śledzenia, teledetekcji, wywiadu radioelektronicznego, łączności oraz analityki danych, co pozwala na budowanie świadomości sytuacyjnej na morzu (_Maritime Domain Awareness_) w czasie zbliżonym do rzeczywistego. W niniejszym podrozdziale omówiono kluczowe rozwiązania technologiczne umożliwiające monitorowanie tak rozległego akwenu.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-sat-ais.png", width: 88%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-sat-ais.jpg", width: 88%)),
   caption: [Koncepcja satelitarnego odbioru sygnałów systemu automatycznej identyfikacji statków (S-AIS). Źródło: @ch1-esa-satais.],
 ) <fig-1-1>
 
 Podstawową warstwę nadzoru nad ruchem morskim na Atlantyku tworzą satelitarne systemy identyfikacji i śledzenia jednostek, które pozwalają na zbieranie danych pozycyjnych daleko poza zasięgiem infrastruktury lądowej:
 
-- *S-AIS* (_Satellite Automatic Identification System_) – system umożliwiający odbiór sygnałów z automatycznych transponderów statków przez satelity umieszczone na niskiej orbicie okołoziemskiej (LEO), co zapewnia ciągłość monitorowania szlaków transatlantyckich.
-- *LRIT* (_Long-Range Identification and Tracking_) – globalny, zamknięty system raportowania pozycji jednostek bezpośrednio do uprawnionych administracji morskich, wykorzystywany w celach bezpieczeństwa i ochrony żeglugi.
-- *VMS* (_Vessel Monitoring System_) – system przeznaczony do stałego nadzoru nad jednostkami rybackimi, odgrywający kluczową rolę w ochronie zasobów morskich oraz zwalczaniu nielegalnych, nieraportowanych i nieuregulowanych połowów (IUU) na wodach atlantyckich.
+- S-AIS (_Satellite Automatic Identification System_) – system umożliwiający odbiór sygnałów z automatycznych transponderów statków przez satelity umieszczone na niskiej orbicie okołoziemskiej (LEO), co zapewnia ciągłość monitorowania szlaków transatlantyckich.
+- LRIT (_Long-Range Identification and Tracking_) – globalny, zamknięty system raportowania pozycji jednostek bezpośrednio do uprawnionych administracji morskich, wykorzystywany w celach bezpieczeństwa i ochrony żeglugi.
+- VMS (_Vessel Monitoring System_) – system przeznaczony do stałego nadzoru nad jednostkami rybackimi, odgrywający kluczową rolę w ochronie zasobów morskich oraz zwalczaniu nielegalnych, nieraportowanych i nieuregulowanych połowów (IUU) na wodach atlantyckich.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-maritime-surveillance.png", width: 88%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-maritime-surveillance.jpg", width: 88%)),
   caption: [Wykorzystanie konstelacji satelitarnych w nadzorze morskim. Źródło: @ch1-esa-surveillance.],
 ) <fig-1-2>
 
@@ -75,8 +75,8 @@ Skuteczne prowadzenie operacji morskich na pełnym Atlantyku wymaga również ni
 
 Stałą wymianę danych między jednostkami na morzu, statkami powietrznymi, służbami kontroli ruchu statków (VTS) oraz centrami dowodzenia na lądzie zapewnia łączność satelitarna (SATCOM). Wykorzystuje ona dwa uzupełniające się segmenty orbitalne:
 
-- *Satelity na orbicie geostacjonarnej (GEO)* – zapewniające stabilne pokrycie rozległych obszarów oceanicznych z jednego punktu nad równikiem, wykorzystywane m.in. do przesyłania dużych wolumenów danych i łączności strategicznej.
-- *Konstelacje na niskiej orbicie okołoziemskiej (LEO)* – gwarantujące niskie opóźnienia transmisji (_low latency_) oraz szerokopasmowy dostęp do sieci także na wysokich szerokościach geograficznych północnego Atlantyku, gdzie sygnał satelitów geostacjonarnych bywa słabszy.
+- Satelity na orbicie geostacjonarnej (GEO) – zapewniające stabilne pokrycie rozległych obszarów oceanicznych z jednego punktu nad równikiem, wykorzystywane m.in. do przesyłania dużych wolumenów danych i łączności strategicznej.
+- Konstelacje na niskiej orbicie okołoziemskiej (LEO) – gwarantujące niskie opóźnienia transmisji (_low latency_) oraz szerokopasmowy dostęp do sieci także na wysokich szerokościach geograficznych północnego Atlantyku, gdzie sygnał satelitów geostacjonarnych bywa słabszy.
 
 W sytuacjach bezpośredniego zagrożenia życia na oceanie kluczową rolę odgrywa międzynarodowy satelitarny system poszukiwawczo-ratowniczy Cospas-Sarsat. System ten wykorzystuje odbiorniki umieszczone na satelitach na orbitach LEO, MEO oraz GEO do wykrywania i lokalizowania sygnałów alarmowych nadawanych na częstotliwości 406~MHz przez radiopławy awaryjne (EPIRB) znajdujące się na wyposażeniu statków. Po odebraniu sygnału i obliczeniu pozycji zagrożonej jednostki, informacja jest niemal natychmiast przekazywana do właściwych centrów koordynacji ratownictwa morskiego (MRCC), co skraca czas dotarcia pomocy na rozległych wodach Atlantyku.
 
@@ -100,7 +100,7 @@ Wykorzystanie uczenia maszynowego (_Machine Learning_) pozwala ponadto na ciąg�
 United States Coast Guard (USCG), czyli amerykańska Straż Przybrzeżna, jest federalną formacją, która odpowiada za bezpieczeństwo morskie Stanów Zjednoczonych. Do jej obowiązków należy nadzorowanie ruchu statków, prowadzenie akcji poszukiwawczo-ratowniczych, ochrona wód terytorialnych, przeciwdziałanie nielegalnym połowom oraz zwalczanie przemytu. Ze względu na rozległość obszarów morskich Atlantyku, wykorzystywane są nowoczesne technologie satelitarne, które mają na celu ułatwienie monitorowania sytuacji na oceanie.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-uscg.png", width: 92%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch1-uscg.jpg", width: 92%)),
   caption: [Najważniejsze aspekty wykorzystania technologii satelitarnych przez US Coast Guard. Źródło: ilustracja wygenerowana za pomocą AI (GPT-6).],
 ) <fig-1-3>
 

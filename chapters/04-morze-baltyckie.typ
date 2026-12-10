@@ -69,7 +69,7 @@ Monitoring żeglugi bazuje na systemach automatycznej identyfikacji statków AIS
 Pozyskiwane dane satelitarne są łączone z infrastrukturą brzegową, lotniczą i nawodną Straży Granicznej. Główny element nadzoru wybrzeża stanowi Zautomatyzowany System Radarowego Nadzoru (ZSRN), obejmujący sieć brzegowych radarów i głowic optoelektronicznych z kamerami termowizyjnymi. Wsparcie z powietrza zapewnia lotnictwo SG wyposażone w system MSS 6000, a na morzu – jednostki pływające. Informacje ze wszystkich sensorów integrowane są w Systemie Wymiany Informacji Bezpieczeństwa Żeglugi (SWIBŻ) oraz Centrum Bezpieczeństwa Morskiego (CBM).
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch4-polish-institutions.png", width: 92%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch4-polish-institutions.jpg", width: 92%)),
   caption: [Krajowa architektura monitoringu bezpieczeństwa Morza Bałtyckiego z udziałem służb i instytucji badawczych. Źródło: ilustracja wygenerowana przez ChatGPT (model GPT-6).],
 ) <fig-4-2>
 
@@ -106,9 +106,9 @@ Zobrazowania satelitarne umożliwiają ponadto zaawansowaną analizę ruchu mors
 
 W operacyjnym nadzorze Morza Bałtyckiego wykorzystuje się zróżnicowane konstelacje satelitarne, dobierane w zależności od wymaganego pasma spektralnego, rozdzielczości przestrzennej oraz częstotliwości rewizyty:
 
-- *Satelity optyczne i wielospektralne (pasywne):* podstawę otwartego monitoringu europejskiego stanowią misje programu Copernicus. Satelity Sentinel-2 dostarczają wielospektralnych zobrazowań o rozdzielczości do 10~m, wykorzystywanych przez służby (m.in. Straż Graniczną i IO PAN) do obserwacji strefy brzegowej, portów oraz weryfikacji zakwitów. Z kolei satelity Sentinel-3, wyposażone w skanery barwy oceanu (OLCI) i radiometry temperatury powierzchni morza (SLSTR), stanowią jedno z kluczowych źródeł danych biooptycznych dla systemu SatBałtyk (#link(<sec-4-4-1>)[podrozdział 4.4.1]). W zadaniach wywiadowczych i identyfikacyjnych uzupełniają je komercyjne satelity optyczne bardzo wysokiej rozdzielczości (VHR), zapewniające rozdzielczość rzędu kilkudziesięciu centymetrów.
-- *Aktualne systemy radarowe SAR:* fundamentem ciągłego nadzoru bałtyckiego jest europejska konstelacja Sentinel-1, pracująca w paśmie 5,405~GHz. W podstawowym trybie szerokiego pasa (IW) satelity te obrazują pas o szerokości 250~km z rozdzielczością 5~m × 20~m, a nowsze jednostki tej serii (Sentinel-1C i Sentinel-1D) wyposażono dodatkowo w anteny do odbioru sygnałów AIS, co przyspiesza korelację danych (por. #link(<sec-2-2-1>)[podrozdział 2.2.1]). Dane z Sentinel-1 zasilają m.in. usługę CleanSeaNet, monitoring zlodzenia IMGW-PIB oraz krajową platformę Sat4Envi.
-- *Konstelacja mikrosatelitów ICEYE:* istotnym uzupełnieniem dużych, publicznych misji radarowych jest fińska konstelacja komercyjnych mikrosatelitów ICEYE, rozwijana przy istotnym udziale polskiego sektora kosmicznego i operująca w paśmie X. W przeciwieństwie do misji Sentinel-1, zoptymalizowanych pod kątem pokrycia szerokich obszarów, satelity ICEYE oferują znacznie wyższą rozdzielczość przestrzenną (sięgającą poniżej 1~m w trybie Spot) oraz wielokrotnie krótszy czas rewizyty, ponieważ dzięki licznej konstelacji ten sam sektor Bałtyku może być obrazowany nawet kilkukrotnie w ciągu doby. Pozwala to na precyzyjną obserwację wybranych celów: weryfikację sylwetek podejrzanych statków, wykrywanie małych jednostek bezzałogowych oraz szczegółowy monitoring portów, terminali energetycznych i morskich farm wiatrowych w każdych warunkach pogodowych.
+- Satelity optyczne i wielospektralne (pasywne): podstawę otwartego monitoringu europejskiego stanowią misje programu Copernicus. Satelity Sentinel-2 dostarczają wielospektralnych zobrazowań o rozdzielczości do 10~m, wykorzystywanych przez służby (m.in. Straż Graniczną i IO PAN) do obserwacji strefy brzegowej, portów oraz weryfikacji zakwitów. Z kolei satelity Sentinel-3, wyposażone w skanery barwy oceanu (OLCI) i radiometry temperatury powierzchni morza (SLSTR), stanowią jedno z kluczowych źródeł danych biooptycznych dla systemu SatBałtyk (#link(<sec-4-4-1>)[podrozdział 4.4.1]). W zadaniach wywiadowczych i identyfikacyjnych uzupełniają je komercyjne satelity optyczne bardzo wysokiej rozdzielczości (VHR), zapewniające rozdzielczość rzędu kilkudziesięciu centymetrów.
+- Aktualne systemy radarowe SAR: fundamentem ciągłego nadzoru bałtyckiego jest europejska konstelacja Sentinel-1, pracująca w paśmie 5,405~GHz. W podstawowym trybie szerokiego pasa (IW) satelity te obrazują pas o szerokości 250~km z rozdzielczością 5~m × 20~m, a nowsze jednostki tej serii (Sentinel-1C i Sentinel-1D) wyposażono dodatkowo w anteny do odbioru sygnałów AIS, co przyspiesza korelację danych (por. #link(<sec-2-2-1>)[podrozdział 2.2.1]). Dane z Sentinel-1 zasilają m.in. usługę CleanSeaNet, monitoring zlodzenia IMGW-PIB oraz krajową platformę Sat4Envi.
+- Konstelacja mikrosatelitów ICEYE: istotnym uzupełnieniem dużych, publicznych misji radarowych jest fińska konstelacja komercyjnych mikrosatelitów ICEYE, rozwijana przy istotnym udziale polskiego sektora kosmicznego i operująca w paśmie X. W przeciwieństwie do misji Sentinel-1, zoptymalizowanych pod kątem pokrycia szerokich obszarów, satelity ICEYE oferują znacznie wyższą rozdzielczość przestrzenną (sięgającą poniżej 1~m w trybie Spot) oraz wielokrotnie krótszy czas rewizyty, ponieważ dzięki licznej konstelacji ten sam sektor Bałtyku może być obrazowany nawet kilkukrotnie w ciągu doby. Pozwala to na precyzyjną obserwację wybranych celów: weryfikację sylwetek podejrzanych statków, wykrywanie małych jednostek bezzałogowych oraz szczegółowy monitoring portów, terminali energetycznych i morskich farm wiatrowych w każdych warunkach pogodowych.
 
 === Integracja danych i cyfrowe platformy analityczne (koncepcja Digital Baltic) <sec-4-3-3>
 
@@ -135,13 +135,13 @@ Platforma działa w oparciu o zautomatyzowane środowisko obliczeniowe SatBałty
 
 Jego główne cele operacyjne obejmują:
 
-- *Monitoring w czasie zbliżonym do rzeczywistego (NRT):* bieżące wyznaczanie ponad stu parametrów fizycznych i biogeochemicznych, m.in. temperatury powierzchni morza, zasolenia, zlodzenia, falowania oraz stężenia chlorofilu a.
-- *Prognozowanie krótkoterminowe:* generowanie prognoz stanu morza w horyzoncie do 48 godzin, wspierających planowanie działań na akwenie.
-- *Wczesne wykrywanie zagrożeń:* szybką identyfikację anomalii środowiskowych i nawigacyjnych, takich jak zakwity sinic, sztormowe falowanie, zjawiska lodowe czy zaburzenia jakości wód.
-- *Otwartą dystrybucję danych:* publikację map tematycznych i szeregów czasowych dla służb morskich, administracji, jednostek badawczych oraz społeczeństwa.
+- Monitoring w czasie zbliżonym do rzeczywistego (NRT): bieżące wyznaczanie ponad stu parametrów fizycznych i biogeochemicznych, m.in. temperatury powierzchni morza, zasolenia, zlodzenia, falowania oraz stężenia chlorofilu a.
+- Prognozowanie krótkoterminowe: generowanie prognoz stanu morza w horyzoncie do 48 godzin, wspierających planowanie działań na akwenie.
+- Wczesne wykrywanie zagrożeń: szybką identyfikację anomalii środowiskowych i nawigacyjnych, takich jak zakwity sinic, sztormowe falowanie, zjawiska lodowe czy zaburzenia jakości wód.
+- Otwartą dystrybucję danych: publikację map tematycznych i szeregów czasowych dla służb morskich, administracji, jednostek badawczych oraz społeczeństwa.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch4-satbaltyk-portal.png", width: 92%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch4-satbaltyk-portal.jpg", width: 92%)),
   caption: [Interfejs portalu systemu SatBałtyk z przykładową wizualizacją wysokości fali znacznej oraz średniego kierunku falowania (model BaltWave) dla Morza Bałtyckiego.],
 ) <fig-4-3>
 
@@ -159,9 +159,9 @@ Bezpieczeństwo transportu morskiego oraz prac prowadzonych na otwartym morzu za
 
 Do najważniejszych produktów wspierających nawigację należą:
 
-- *Prognozy falowania (model BaltWave):* wyznaczanie wysokości fali znacznej oraz średniego kierunku falowania, co pozwala armatorom i kapitanom statków unikać rejonów o ekstremalnym stanie morza i planować bezpieczne trasy żeglugowe.
-- *Monitoring zlodzenia:* określanie zasięgu, koncentracji oraz grubości pokrywy lodowej w okresie zimowym (szczególnie w Zatoce Botnickiej, Zatoce Fińskiej oraz na akwenach przybrzeżnych), co ogranicza ryzyko uszkodzenia kadłubów i wspiera planowanie pracy lodołamaczy.
-- *Prądy morskie i wahania poziomu morza:* bieżąca informacja o cyrkulacji powierzchniowej oraz spiętrzeniach sztormowych, istotna przy manewrowaniu w wąskich cieśninach, podejściach do portów i na płytkich wodach przybrzeżnych.
+- Prognozy falowania (model BaltWave): wyznaczanie wysokości fali znacznej oraz średniego kierunku falowania, co pozwala armatorom i kapitanom statków unikać rejonów o ekstremalnym stanie morza i planować bezpieczne trasy żeglugowe.
+- Monitoring zlodzenia: określanie zasięgu, koncentracji oraz grubości pokrywy lodowej w okresie zimowym (szczególnie w Zatoce Botnickiej, Zatoce Fińskiej oraz na akwenach przybrzeżnych), co ogranicza ryzyko uszkodzenia kadłubów i wspiera planowanie pracy lodołamaczy.
+- Prądy morskie i wahania poziomu morza: bieżąca informacja o cyrkulacji powierzchniowej oraz spiętrzeniach sztormowych, istotna przy manewrowaniu w wąskich cieśninach, podejściach do portów i na płytkich wodach przybrzeżnych.
 
 Informacje te mają również znaczenie dla ochrony i obsługi morskiej infrastruktury krytycznej, w tym morskich farm wiatrowych, platform wydobywczych oraz gazociągów i kabli podmorskich, ułatwiając wyznaczanie bezpiecznych okien pogodowych dla jednostek serwisowych i inspekcyjnych.
 

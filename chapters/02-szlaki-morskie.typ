@@ -55,11 +55,18 @@ System TSVTS, uruchomiony w 2003~r., obejmuje tor wodny o długości 164 mil mor
 Największe porty Europy leżą nad Morzem Północnym. W 2025~r. Rotterdam (#link(<fig-2-2>)[rys. 2.2]) przeładował 428,4~mln~t ładunków, w tym 197,0~mln~t ładunków płynnych, oraz 14,2~mln~TEU @ref-13, Antwerpia-Brugia 266,5~mln~t @ref-14, a Hamburg 114,6~mln~t @ref-15.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch2-rotterdam.jpg", width: 92%)),
-  caption: [Port w Rotterdamie: a) obszar Maasvlakte; b) terminal kontenerowy. Źródło: @ref-16 @ref-17.],
+  subfigures(
+    width: 92%,
+    labels: false,
+    ("/assets/images/ch2-rotterdam-a.jpg", 1.333),
+    ("/assets/images/ch2-rotterdam-b.jpg", 1.333),
+  ),
+  caption: [Port w Rotterdamie: obszar Maasvlakte (po lewej) i terminal kontenerowy (po prawej). Źródło: @ref-16 @ref-17.],
 ) <fig-2-2>
 
 Praca portu zależy od dwóch systemów informatycznych: systemu operacyjnego terminalu (TOS), który planuje pracę suwnic i placów składowych, oraz portowego systemu wymiany danych (PCS), łączącego armatorów, spedytorów, przewoźników i służby celne. Agencja UE ds. Cyberbezpieczeństwa (ENISA) wskazuje, że stały dostęp podmiotów zewnętrznych do zasobów portu, zwłaszcza w środowisku PCS, znacznie powiększa powierzchnię ataku @ref-18. Przykładem takiej podatności był kod PIN uprawniający kierowcę do odbioru kontenera. W Antwerpii-Brugii zastąpił go obowiązkowy od stycznia 2024~r. system _Certified Pick up_ @ref-19: armator generuje cyfrowe prawo zwolnienia kontenera, przekazywane kolejnym firmom w łańcuchu, a terminal wydaje ładunek wyłącznie zidentyfikowanemu przewoźnikowi @ref-20. W Rotterdamie tę funkcję pełni usługa _Secure Chain_ systemu Portbase, w której awizację w terminalu może złożyć tylko upoważniony przewoźnik @ref-21.
+
+Rotterdam i Hamburg należą do portów, które jako pierwsze wdrażały automatyzację przeładunków. Terminal ECT Delta w Rotterdamie, otwarty w 1993~r., był pierwszym terminalem kontenerowym z bezzałogowymi suwnicami placowymi i automatycznie kierowanymi pojazdami, a terminal Altenwerder w Hamburgu przejął to rozwiązanie w 2002~r. @ref-93. Pierwszeństwo we wdrożeniach nie oznacza jednak najwyższej sprawności w skali świata. Indeks _Container Port Performance Index_ Banku Światowego i S&P Global za 2025~r. porządkuje 400 portów według czasu pobytu kontenerowców w porcie. Pierwsze miejsce zajmuje w nim chiński port Fuzhou, jedynym portem europejskim w pierwszej dwudziestce jest Algeciras (12. miejsce), a Hamburg i Rotterdam zajmują odpowiednio 239. i 333. miejsce @ref-94. Indeks mierzy wyłącznie czas obsługi statku, a nie zakres zastosowanych technologii ani ochronę systemów informatycznych, dlatego nie rozstrzyga, które porty są najbardziej zaawansowane technicznie. Pokazuje natomiast, że porty europejskie nie są pod względem sprawności wzorcem dla portów azjatyckich.
 
 === Morska infrastruktura energetyczna <sec-2-1-3>
 
@@ -107,8 +114,11 @@ Na Morzu Czarnym firma Ambrey odnotowała w 2026~r. ponad 300 ataków, w któryc
 Statki w strefie działań wojennych często wyłączają AIS lub nadają fałszywe dane, dlatego podstawowym sensorem jest satelitarny radar z syntetyczną aperturą (SAR), niezależny od oświetlenia i zachmurzenia. Satelity Sentinel-1 pracują w paśmie C na częstotliwości 5,405~GHz i w trybie interferometrycznym szerokiego pasa (IW) obrazują pas o szerokości 250~km z rozdzielczością 5~m × 20~m. Docelową konstelację tworzą Sentinel-1C i Sentinel-1D, co daje sześciodniowy cykl powtarzania orbity; oba mają antenę do odbioru AIS @ref-32. Stalowy kadłub odbija sygnał znacznie silniej niż powierzchnia morza. Detektor SUMO, opracowany we Wspólnym Centrum Badawczym Komisji Europejskiej, wyszukuje takie echa metodą stałego poziomu fałszywych alarmów (CFAR): próg detekcji dobiera się do lokalnej jasności tła morskiego, tak aby odsetek fałszywych wykryć pozostawał stały @ref-33. Wykrycia kojarzy się z pozycjami AIS przeliczonymi na chwilę wykonania zobrazowania (#link(<fig-2-3>)[rys. 2.3a]). Echo bez odpowiadającego mu komunikatu wskazuje jednostkę, która nie nadaje, a komunikat bez echa – pozycję sfałszowaną. Rozdzielczość trybu IW pozwala wykryć statek, ale nie rozpoznać jego typu; do tego potrzebne są zobrazowania o rozdzielczości metrowej. Ten sam radar służy do wykrywania rozlewów olejowych (#link(<fig-2-3>)[rys. 2.3b]), opisanego w #link(<sec-2-2-5>)[podrozdziale 2.2.5].
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch2-sar-ais-spill.png", width: 95%)),
-  caption: [Zastosowania radaru SAR: a) kojarzenie wykryć radarowych z pozycjami AIS (schemat); b) rozlew olejowy na północ od Korsyki na zobrazowaniu satelity Sentinel-1 z października 2018~r. Źródło: a) opracowanie z użyciem AI (Claude Fable 5.2) na podstawie @ref-33; b) @ref-34.],
+  subfigures(
+    ("/assets/images/ch2-sar-ais-spill-a.png", 1.255),
+    ("/assets/images/ch2-sar-ais-spill-b.jpg", 1.437),
+  ),
+  caption: [Zastosowania radaru SAR: (a) kojarzenie wykryć radarowych z pozycjami AIS (schemat), (b) rozlew olejowy na północ od Korsyki na zobrazowaniu satelity Sentinel-1 z października 2018~r. Źródło: (a) opracowanie z użyciem AI (Claude Fable 5.2) na podstawie @ref-33, (b) @ref-34.],
 ) <fig-2-3>
 
 === Ochrona infrastruktury podmorskiej <sec-2-2-2>
@@ -146,8 +156,11 @@ Sygnały otwarte GPS L1 C/A i Galileo E1 mają tę samą częstotliwość nośn�
 Rozróżnia się trzy mechanizmy. Zagłuszanie (ang. _jamming_) polega na emisji szumu lub sygnału o przestrajanej częstotliwości, która uniemożliwia śledzenie kodu. Fałszowanie (ang. _spoofing_) to emisja sygnałów o strukturze zgodnej z satelitarnymi, lecz ze zmienionym opóźnieniem lub treścią depeszy nawigacyjnej, przez co odbiornik wyznacza błędną pozycję lub czas. Trzecim mechanizmem jest retransmisja przechwyconego sygnału (ang. _meaconing_) @ref-55. Błąd przenosi się na urządzenia mostka zasilane pozycją GNSS, w tym ECDIS (#link(<fig-2-5>)[rys. 2.5a]) i AIS. Zagłuszanie rozpoznaje się w odbiorniku po spadku stosunku mocy nośnej do gęstości szumu (C/N#sub[0]) i po zmianie nastawy automatycznej regulacji wzmocnienia (ARW) @ref-56. Antena wieloelementowa o sterowanej charakterystyce pozwala ustawić minimum charakterystyki w kierunku źródła zakłóceń albo wiązki w kierunkach satelitów @ref-57.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch2-ecdis-jamming.png", width: 95%)),
-  caption: [Podatność nawigacji statku na zakłócenia: a) stanowisko radaru i systemu ECDIS na mostku; b) obliczona moc sygnału zakłócającego na tle mocy sygnału GPS (propagacja w wolnej przestrzeni, anteny izotropowe). Źródło: a) @ref-58; b) opracowanie z użyciem AI (Claude Fable 5.2) na podstawie @ref-52.],
+  subfigures(
+    ("/assets/images/ch2-ecdis-jamming-a.jpg", 1.24),
+    ("/assets/images/ch2-ecdis-jamming-b.png", 1.734),
+  ),
+  caption: [Podatność nawigacji statku na zakłócenia: (a) stanowisko radaru i systemu ECDIS na mostku, (b) obliczona moc sygnału zakłócającego na tle mocy sygnału GPS (propagacja w wolnej przestrzeni, anteny izotropowe). Źródło: (a) @ref-58, (b) opracowanie z użyciem AI (Claude Fable 5.2) na podstawie @ref-52.],
 ) <fig-2-5>
 
 === Wykrywanie i mapowanie zakłóceń GNSS <sec-2-3-2>
@@ -162,7 +175,7 @@ Komunikat AIS nie zawiera elementu potwierdzającego nadawcę (#link(<sec-2-1-4>
 
 Wykrywanie polega na sprawdzaniu spójności komunikatów z obrazem SAR (#link(<sec-2-2-1>)[podrozdział 2.2.1]), z kinematyką statku (skoki pozycji, prędkość nieosiągalna dla danego typu jednostki) oraz z pomiarem radiowym, ponieważ przesunięcie Dopplera odebranego sygnału nie zależy od treści komunikatu. Sam brak komunikatów nie dowodzi wyłączenia nadajnika, gdyż przy dużym natężeniu ruchu odbiornik satelitarny traci część z nich wskutek kolizji @ref-28.
 
-Rozwiązaniem systemowym jest następca AIS, system wymiany danych w paśmie VHF (VDES), opisany w zaleceniu ITU-R M.2092. Poprawki do konwencji SOLAS przyjęte w maju 2026~r. dopuszczają go od stycznia 2028~r. jako zamiennik AIS, a uwierzytelnianiu komunikatów poświęcono wytyczną IALA G1192 @ref-67.
+Rozwiązaniem systemowym jest następca AIS, system wymiany danych w paśmie VHF (VDES), opisany w zaleceniu ITU-R M.2092. Poprawki do konwencji SOLAS przyjęte w maju 2026~r. dopuszczają go od stycznia 2028~r. jako zamiennik AIS, a uwierzytelnianiu komunikatów poświęcono wytyczną IALA G1192 @ref-67. Według IMO system przesyła dane szybciej niż AIS, w relacjach statek–statek i statek–brzeg, przez stacje naziemne i satelity, oraz umożliwia uwierzytelnianie komunikatów AIS, co ma ograniczyć ich fałszowanie @ref-97. Poprawki dopuszczają VDES, lecz go nie nakazują, dlatego po 2028~r. urządzenia obu systemów będą używane równolegle.
 
 === Cyberbezpieczeństwo systemów statkowych i portowych <sec-2-3-4>
 
@@ -173,6 +186,8 @@ Rezolucja IMO MSC.428(98) zaleca ujęcie ryzyka cybernetycznego w systemie zarz�
 === Technologie zapewniania odporności <sec-2-3-5>
 
 Pierwszą grupą rozwiązań jest uwierzytelnianie sygnału. Usługa OSNMA systemu Galileo, operacyjna od lipca 2025~r. @ref-73, dodaje do depeszy nawigacyjnej I/NAV sygnału E1-B 40 bitów w polu dotąd zarezerwowanym. Wykorzystuje protokół TESLA, w którym kody uwierzytelniające oblicza się kluczem ujawnianym z opóźnieniem, a klucz główny łańcucha potwierdza podpis ECDSA @ref-74. OSNMA chroni treść depeszy, lecz nie pomiar odległości, dlatego nie wykrywa retransmisji. Lukę tę ma zamknąć usługa uwierzytelniania sygnału (SAS). We wrześniu 2026~r. pięć satelitów Galileo nadawało szyfrowany sygnał testowy, z którego odbiorniki na poligonie Jammertest w Norwegii wyznaczyły pozycję w warunkach fałszowania @ref-75.
+
+W amerykańskim systemie GPS, opisanym obok Galileo w #link(<sec-1-2-2>)[podrozdziale 1.2.2], uwierzytelnianie sygnału cywilnego pozostaje na etapie eksperymentu. Protokół Chimera, opracowany w laboratorium badawczym sił powietrznych USA (AFRL), uwierzytelnia łącznie dane orbitalne i pomiar odległości między satelitą a odbiornikiem @ref-95, czyli obejmuje w jednym mechanizmie to, co w Galileo rozdzielono między usługi OSNMA i SAS. Testuje się go na eksperymentalnym satelicie NTS-3, wyniesionym w sierpniu 2025~r. @ref-96. Spośród tych dwóch systemów odbiornik statkowy może więc obecnie potwierdzić kryptograficznie pochodzenie depeszy nawigacyjnej wyłącznie w Galileo.
 
 Drugą grupą są odbiorniki wielosystemowe. Norma IMO MSC.401(95), stosowana do urządzeń instalowanych od końca 2017~r., stwierdza, że odporność na zakłócenia rośnie przy użyciu co najmniej dwóch niezależnych systemów radionawigacyjnych lub częstotliwości @ref-76. Pomiary z Zatoki Gdańskiej pokazują jednak, że zagłuszenie pozostałych konstelacji pozostawia odbiornik z jednym, sfałszowanym systemem @ref-60.
 
@@ -214,11 +229,13 @@ Druga grupa rozwiązań dotyczy łączności służb państwowych. Program GOVSA
 
 === Wnioski: luki technologiczne i kierunki rozwoju <sec-2-4-5>
 
-Z analizy rozwiązań opisanych w rozdziale 2 wynikają trzy wnioski. Po pierwsze, podstawowym źródłem danych o ruchu statków pozostaje AIS, system pozbawiony uwierzytelniania (#link(<sec-2-1-4>)[podrozdział 2.1.4]). Wiarygodność europejskiego obrazu sytuacji zależy zatem od weryfikacji sensorami niekooperacyjnymi: radarem satelitarnym, zobrazowaniami optycznymi, bezzałogowcami i czujnikami światłowodowymi (#link(<sec-2-2-1>)[podrozdziały 2.2.1], #link(<sec-2-2-2>)[2.2.2] i #link(<sec-2-4-2>)[2.4.2]). Kierunkiem rozwoju jest uwierzytelnianie komunikatów w systemie VDES oraz sygnałów nawigacyjnych w usługach OSNMA i SAS (#link(<sec-2-3-3>)[podrozdziały 2.3.3] i #link(<sec-2-3-5>)[2.3.5]).
+Z analizy rozwiązań opisanych w rozdziale 2 wynikają cztery wnioski. Po pierwsze, podstawowym źródłem danych o ruchu statków pozostaje AIS, system pozbawiony uwierzytelniania (#link(<sec-2-1-4>)[podrozdział 2.1.4]). Wiarygodność europejskiego obrazu sytuacji zależy zatem od weryfikacji sensorami niekooperacyjnymi: radarem satelitarnym, zobrazowaniami optycznymi, bezzałogowcami i czujnikami światłowodowymi (#link(<sec-2-2-1>)[podrozdziały 2.2.1], #link(<sec-2-2-2>)[2.2.2] i #link(<sec-2-4-2>)[2.4.2]). Kierunkiem rozwoju jest uwierzytelnianie komunikatów w systemie VDES oraz sygnałów nawigacyjnych w usługach OSNMA i SAS (#link(<sec-2-3-3>)[podrozdziały 2.3.3] i #link(<sec-2-3-5>)[2.3.5]). Najbliższą datą graniczną jest 1 stycznia 2028~r., od którego statki mogą zastąpić AIS systemem VDES. Będzie to pierwsza zmiana usuwająca przyczynę fałszowania obrazu ruchu, a nie tylko ułatwiająca jego wykrywanie, przy czym jej skutki będą narastać stopniowo, wraz z wymianą urządzeń na statkach.
 
 Po drugie, obserwacja satelitarna ma ograniczoną ciągłość: akwen jest widoczny wyłącznie w chwili przelotu, a zobrazowanie zamawia się z wyprzedzeniem. Ciągły nadzór nad wąskimi gardłami i infrastrukturą podmorską zapewniają sensory stałe, takie jak radary VTS i czujniki DAS, natomiast satelity i bezzałogowce służą przede wszystkim do weryfikacji alertów.
 
 Po trzecie, CISE ogranicza rozproszenie danych między służbami, lecz jego skuteczność zależy od liczby podłączonych systemów krajowych i od gotowości instytucji, w tym wojskowych, do udostępniania informacji. Wspólnym kierunkiem rozwoju jest dalsza automatyzacja analizy, w tym rozbudowa zestawów reguł ABM, oraz bezpieczna łączność GOVSATCOM i IRIS#super[2], umożliwiająca przekazywanie wyników tej analizy jednostkom na morzu.
+
+Po czwarte, zestawienie z rozwiązaniami amerykańskimi opisanymi w #link(<sec-1-3>)[podrozdziale 1.3] pokazuje, że po obu stronach Atlantyku stosuje się te same klasy narzędzi, w tym odbiór AIS z orbity i system Cospas-Sarsat. Różnice dotyczą organizacji nadzoru i tempa wdrożeń. W Stanach Zjednoczonych zadania dzieli kilka instytucji jednego państwa, m.in. Straż Przybrzeżna (USCG), natomiast w UE są one rozłożone między agencje unijne i służby wielu państw członkowskich, co tłumaczy potrzebę wspólnego nadzoru morskiego opartego na wymianie danych w środowisku CISE. W nawigacji satelitarnej Europa wdrożyła uwierzytelnianie wcześniej: usługa OSNMA działa operacyjnie, a jej amerykański odpowiednik pozostaje eksperymentem (#link(<sec-2-3-5>)[podrozdział 2.3.5]).
 
 == Podsumowanie <sec-2-5>
 
@@ -226,4 +243,6 @@ Nadzór nad żeglugą wokół Europy opiera się na kilku warstwach o różnym z
 
 Zagrożenia fizyczne i cyfrowe są ze sobą powiązane. Jednostki uczestniczące w atakach, uszkodzeniach infrastruktury lub obchodzeniu sankcji wyłączają nadajniki AIS albo nadają fałszywe dane, a zakłócenia GNSS zniekształcają jednocześnie pozycję statku i obraz ruchu widziany przez służby. Wykrywanie polega więc na zestawianiu niezależnych źródeł: echa radarowego z komunikatem AIS, zgłoszonej pozycji z kinematyką statku oraz pomiaru radiowego z treścią komunikatu.
 
-Rozwiązania zwiększające odporność są na różnym etapie wdrożenia. Operacyjnie działają uwierzytelnianie depeszy Galileo (OSNMA), odbiorniki wielosystemowe i wymagania cyberbezpieczeństwa dla nowych statków. W fazie testów pozostają uwierzytelnianie sygnału (SAS), system VDES jako następca AIS oraz naziemny system R-Mode na Bałtyku.
+Rozwiązania zwiększające odporność są na różnym etapie wdrożenia. Operacyjnie działają uwierzytelnianie depeszy Galileo (OSNMA), odbiorniki wielosystemowe i wymagania cyberbezpieczeństwa dla nowych statków. W fazie testów pozostają uwierzytelnianie sygnału (SAS), system VDES jako następca AIS oraz naziemny system R-Mode na Bałtyku. Najwięcej może zmienić VDES: od 1 stycznia 2028~r. statki mogą stosować go zamiast AIS, a uwierzytelnianie komunikatów utrudni podszywanie się pod inne jednostki i nadawanie fałszywych pozycji. Do tego czasu, a także później, dopóki oba systemy będą używane równolegle, wiarygodność obrazu ruchu zależy od weryfikacji niezależnymi sensorami.
+
+Rola Europy nie ogranicza się do systemu Galileo. Własnymi rozwiązaniami europejskimi są również satelity radarowe Sentinel-1 programu Copernicus, usługi agencji EMSA, środowisko CISE, łączność GOVSATCOM i IRIS#super[2] oraz pole testowe R-Mode. W uwierzytelnianiu sygnału nawigacyjnego Europa wyprzedza Stany Zjednoczone, gdzie analogiczny mechanizm dla GPS jest dopiero testowany. Pod względem sprawności portów przewagę mają natomiast porty azjatyckie. Wspólny nadzór morski, czyli łączenie danych wielu służb i państw w jeden obraz sytuacji, jest odpowiedzią na rozproszenie kompetencji w UE i pozostaje zbieżny z wnioskiem rozdziału 1 o współpracy państw po obu stronach Atlantyku.

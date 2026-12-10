@@ -45,7 +45,7 @@ Podstawowym narzędziem globalnego śledzenia żeglugi jest satelitarny system a
 Zasadniczym ograniczeniem S-AIS jest jego kooperacyjny charakter – system rejestruje wyłącznie te jednostki, które same nadają poprawne sygnały. W regionie Azji Wschodniej powszechnym zagrożeniem jest zjawisko tzw. „ciemnej floty” (_dark vessels_), obejmujące statki celowo wyłączające transpondery podczas nielegalnych połowów, niejawnych przeładunków paliw na pełnym morzu (_ship-to-ship_) czy działań w ramach tzw. szarej strefy (np. chińskiej milicji morskiej). Coraz częściej odnotowuje się również _AIS spoofing_, czyli celowe fałszowanie współrzędnych GNSS w celu ukrycia rzeczywistej trasy jednostki lub symulowania obecności statków w innym rejonie (#link(<fig-3-2>)[rys. 3.2]). Z perspektywy analitycznej oznacza to, że sam S-AIS nie wystarcza do pełnej kontroli akwenu i musi być uzupełniany przez niezależne, niekooperacyjne sensory teledetekcyjne.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch3-sais-spoofing.png", width: 92%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch3-sais-spoofing.jpg", width: 92%)),
   caption: [Zasada działania satelitarnego systemu identyfikacji statków (S-AIS) z orbity LEO oraz główne metody unikania wykrycia: wyłączenie transpondera (_dark vessel_) i fałszowanie pozycji (_AIS spoofing_). Źródło: ilustracja wygenerowana przez AI (Gemini 4 Neon).],
 ) <fig-3-2>
 
@@ -91,7 +91,7 @@ Monitoring opiera się na dwóch komplementarnych segmentach. Satelity geostacjo
 Znaczenie mają także zastosowania poza cyklonami: satelity wspierają obserwację powodzi, fal upałów, pożarów i burz konwekcyjnych, a programy takie jak Copernicus i Międzynarodowa Karta Przestrzeni Kosmicznej i Kataklizmów udostępniają zobrazowania do bieżącego reagowania kryzysowego.
 
 #figure(
-  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch3-typhoon-monitoring.png", width: 92%)),
+  box(stroke: 0.4pt + hairline, inset: 2pt, image("../assets/images/ch3-typhoon-monitoring.jpg", width: 92%)),
   caption: [Satelitarne monitorowanie cyklonów tropikalnych i ekstremalnych zjawisk pogodowych na akwenach Azji Wschodniej. Źródło: ilustracja wygenerowana przez AI (GPT-5.6 Luna).],
 ) <fig-3-3>
 

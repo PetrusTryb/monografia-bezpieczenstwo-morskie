@@ -1,5 +1,5 @@
 # Ujednolicona bibliografia monografii (format Hayagriva YAML)
-# Zawiera źródła z rozdziału 1 (dotychczasowe odnośniki URL) oraz pełną bibliografię rozdziału 2 ([1]–[92]).
+# Zawiera źródła z rozdziału 1 (dotychczasowe odnośniki URL) oraz pełną bibliografię rozdziału 2 ([1]–[97]).
 
 # --- Źródła z rozdziału 1 ---
 
@@ -881,3 +881,38 @@ ref-92:
   author: "EU Space"
   date: 2026
   url: https://eu-space.europa.eu/news/observer-how-european-union-accelerating-and-reinforcing-iris2
+
+ref-93:
+  type: report
+  title: "Container Terminal Automation. A PEMA Information Paper"
+  author: "Port Equipment Manufacturers Association (PEMA)"
+  date: 2016
+  url: https://www.pema.org/wp-content/uploads/2022/09/PEMA-IP12-Container-Terminal-Automation.pdf
+
+ref-94:
+  type: report
+  title: "The Container Port Performance Index 2025: A Comparable Assessment of Performance based on Vessel Time in Port"
+  author: "Bank Światowy, S&P Global Market Intelligence"
+  date: 2026
+  url: https://hdl.handle.net/10986/45008
+
+ref-95:
+  type: report
+  title: "Navigation Technology Satellite – 3 (NTS-3)"
+  author: "Air Force Research Laboratory"
+  date: 2026
+  url: https://www.afresearchlab.com/navigation-technology-satellite-3-nts-3-program
+
+ref-96:
+  type: report
+  title: "AFRL’s NTS-3 Vanguard Set for Launch Aboard ULA Vulcan Rocket"
+  author: "Air Force Research Laboratory"
+  date: 2025
+  url: https://www.afresearchlab.com/afrls-nts-3-vanguard-set-for-launch-aboard-ula-vulcan-rocket
+
+ref-97:
+  type: report
+  title: "Maritime Safety Committee – 111th session (MSC 111), 13–22 May 2026"
+  author: "IMO"
+  date: 2026
+  url: https://www.imo.org/en/MediaCentre/MeetingSummaries/Pages/Temporary-MSC-111.aspx
