@@ -4,6 +4,35 @@
 
 #chapter-slide(1, [Rozwiązania związane z bezpieczeństwem Atlantyku], [M. Góralczyk, A. Dybowski, A. Berkowska, A. Szydłowski])
 
+// --- Wprowadzenie ---
+#slide([Wprowadzenie], author: [A. Szydłowski])[
+  #cols[
+    #card([1.1 Problematyka Atlantyku], height: 44mm)[
+      - Znaczenie gospodarcze oceanu
+      - Zagrożenia i instytucje
+    ]
+  ][
+    #card([1.2 Stosowane technologie], height: 44mm)[
+      - Śledzenie statków i teledetekcja
+      - Łączność, nawigacja, fuzja danych i AI
+    ]
+  ]
+  #v(1mm)
+  #cols[
+    #card([1.3 Rozwiązania amerykańskie], height: 44mm)[
+      - US Coast Guard, NGA
+      - JIATF South, NOAA
+    ]
+  ][
+    #card([1.4 Rozwiązania europejskie], height: 44mm)[
+      - EMSA, Frontex, MAOC-N
+      - NATO i kable podmorskie
+    ]
+  ]
+  #v(1mm)
+  Jak satelity pomagają nadzorować ocean zbyt duży dla jednego państwa?
+]
+
 // --- 1.1 ---
 #let s = slide.with(author: [A. Dybowski])
 
@@ -235,5 +264,29 @@
       - AIS i SAR: statki stojące nad trasą kabla
       - Sygnał do wysłania okrętu lub samolotu
     ]
+  ]
+]
+
+// --- Podsumowanie ---
+#slide([Podsumowanie rozdziału 1], author: [A. Szydłowski], source: [rozdział 1 monografii])[
+  #cols[
+    #card([Co już działa], height: 74mm)[
+      - Śledzenie statków: S-AIS, LRIT, VMS
+      - SAR i optyka: statki bez AIS
+      - Cospas-Sarsat i łączność satelitarna
+      - Nowości: Sentinel-1C i 1D, AI, IRIS²
+    ]
+  ][
+    #card([Kierunki rozwoju], height: 74mm)[
+      - Wymiana danych między służbami (CISE)
+      - Współpraca UE, NATO i USA
+      - Ochrona kabli: satelity i czujniki podwodne
+      - Współpraca z Afryką Zachodnią
+      - Odporność nawigacji na zakłócenia
+    ]
+  ]
+  #v(2mm)
+  #card([Wniosek], dark: true)[
+    Atlantyk jest zbyt duży, aby jedno państwo kontrolowało go samodzielnie. Jego bezpieczeństwo zależy od wspólnego nadzoru morskiego państw po obu stronach oceanu.
   ]
 ]
